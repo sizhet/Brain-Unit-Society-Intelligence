@@ -1,0 +1,29 @@
+{
+  "title": "Brain Unit Society Intelligence (BUSI): From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    }
+  ],
+  "description": "<p>Brain Unit Society Intelligence (BUSI) investigates how independently growing intelligence units may form societies capable of qualified interaction, cooperation, collective learning, and controlled organizational evolution. Building on Dual-System Mountain-Echo Intelligence (DSMEI), BUSI proposes three mutually reinforcing scaling directions: individual intelligence, interaction intelligence, and organization intelligence.</p><p>The proposed framework includes progressive digital handshaking, caller-side perspective mapping, growing partner intelligence, multi-perspective collective power localization, structural cooperation contracts, and growing interaction and cooperation methods. It distinguishes agreement, commitment, contract formation, method qualification, execution, and independent verification. Collective learning is treated as the production, qualification, retention, and conditional inheritance of intelligence assets, rather than merely the cooperative use of existing capabilities.</p><p>The initial research release is designed around twelve core papers, four engineering specifications, three laboratory examples, ten testable hypotheses, eight comparative baseline families, and an evidence-gated MVP roadmap. It includes the specialized research relay Intelligence Handshaking and Growing Interaction Protocols (IHGIP), with seven additional relay directions reserved for future research. The proposed experiments examine whether society-level capabilities can improve while individual base intelligence remains fixed, accounting for preparation, execution, learning, maintenance, and recovery costs.</p><p>BUSI follows a focused core, distributed research, open relay, and collective learning approach. The current evidence status is EV0–EV1: conceptual proposals and engineering designs. Comparative advantages, autonomous protocol evolution, and sustained organizational growth remain hypotheses requiring controlled empirical validation. Governance intelligence may grow, but authority must not expand without explicit authorization.</p>",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "language": "eng",
+  "keywords": [
+    "Brain Unit Society Intelligence",
+    "Structural Intelligence",
+    "Multi-Agent Systems",
+    "Digital Handshaking",
+    "Partner Intelligence",
+    "Perspective Mapping",
+    "Collective Power Localization",
+    "Structural Cooperation Contracts",
+    "Interaction Protocol Learning",
+    "Cooperation Method Learning",
+    "Collective Learning",
+    "Intelligence Inheritance",
+    "Organization Intelligence",
+    "Intelligence Governance",
+    "Method Learning"
+  ]
+}

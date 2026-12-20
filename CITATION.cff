@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it using the metadata below."
+title: "Brain Unit Society Intelligence (BUSI): From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: "0.1.0"
+repository-code: "https://github.com/sizhet/Brain-Unit-Society-Intelligence"
+abstract: >-
+  Brain Unit Society Intelligence (BUSI) proposes a structural intelligence
+  research framework in which independently growing intelligence units may
+  develop qualified relationships, interaction protocols, cooperation methods,
+  and organizational intelligence. Building on Dual-System Mountain-Echo
+  Intelligence (DSMEI), the framework investigates progressive digital
+  handshaking, caller-side perspective mapping, growing partner intelligence,
+  multi-perspective collective power localization, structural cooperation
+  contracts, executable cooperation, and collective intelligence production
+  and inheritance. It distinguishes individual, partner, cooperation, and
+  organization intelligence, and explores individual, interaction, and
+  organization intelligence scaling as mutually reinforcing research axes.
+  The initial research snapshot includes candidate architectures, engineering
+  specifications, experimental designs, falsifiable hypotheses, comparative
+  baselines, and an evidence-gated MVP validation roadmap. It also establishes
+  a distributed research organization with open Relay Pieces, including
+  Intelligence Handshaking and Growing Interaction Protocols (IHGIP).
+  The proposed comparative advantages remain subject to empirical validation;
+  the current evidence status is EV0–EV1.
+keywords:
+  - Brain Unit Society Intelligence
+  - Structural Intelligence
+  - Multi-Agent Systems
+  - Growing Partner Intelligence
+  - Digital Handshaking
+  - Perspective Mapping
+  - Collective Power Localization
+  - Structural Cooperation Contracts
+  - Interaction Protocol Learning
+  - Method Learning
+  - Collective Learning
+  - Organization Intelligence
+  - Intelligence Inheritance
+  - Minimal Threshold Evolution
+  - Mountain-Echo Intelligence
+# Add date-released and doi after the actual release and DOI assignment.
+# Confirm author metadata, repository URL, and license before publication.
