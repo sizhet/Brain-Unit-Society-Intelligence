@@ -421,4 +421,15 @@
     Multi-Perspective Localization, Anchor-Based Framing, Structural Matching, and Growing Market Intelligence. \ 
     Repository: https://github.com/sizhet/Market-Curve-Pattern-Match-Algorithm-2027
     
-                
+115. Secondary Intelligence Structure Library (SISL) - \
+    From Bottom-Up Structural Discovery and Intelligence Responsibility Allocation to Reusable Engineering Components, Cross-Structure Method Transfer, and Growing Intelligence Organization. \ 
+    Repository: https://github.com/sizhet/Secondary-Intelligence-Structure-Library            
+    
+116. Dual-System Mountain-Echo Intelligence (DSMEI) - \
+    From Cross-System Localization and Algorithm Refactoring to In-Situ Growth, Emergent Language, and Self-Evolving Intelligence Orchestration. \ 
+    Repository: https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence
+    
+117. Brain Unit Society Intelligence (BUSI) - \
+    From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations \ 
+    Repository: https://github.com/sizhet/Brain-Unit-Society-Intelligence   
+     

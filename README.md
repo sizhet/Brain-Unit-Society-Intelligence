@@ -231,7 +231,16 @@ Contributions are welcome in the form of counterexamples, reproducible tests, al
 
 Use [CITATION.cff](CITATION.cff) for citation metadata once finalized. Consult [LICENSE](LICENSE) for applicable terms, [CHANGELOG](CHANGELOG.md) for version history and [release notes](GitHub-Release-Notes-v0.1.0.md) for release scope. The DOI and publication date should be recorded only after issuance. The repository owner should verify external URLs, internal paths, figure terminology, author metadata and license before publication. The Zenodo metadata source is named `zenodo.json` for convenient file handling; rename it to `.zenodo.json` in the repository if required by the integration.
 
-## 17. Research outlook
+---
+
+## 17. DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
+## 18. Research outlook
 
 The future of AI may not be a single intelligence that knows everything, but a growing society of intelligences that increasingly knows how to work, learn and evolve together.
 
