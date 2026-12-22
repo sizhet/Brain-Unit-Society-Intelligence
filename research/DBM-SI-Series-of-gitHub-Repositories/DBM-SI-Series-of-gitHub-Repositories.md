@@ -430,6 +430,10 @@
     Repository: https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence
     
 117. Brain Unit Society Intelligence (BUSI) - \
-    From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations \ 
+    From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations. \ 
     Repository: https://github.com/sizhet/Brain-Unit-Society-Intelligence   
      
+118. Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI) - \
+    From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence. \ 
+    Repository: https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies
+         
