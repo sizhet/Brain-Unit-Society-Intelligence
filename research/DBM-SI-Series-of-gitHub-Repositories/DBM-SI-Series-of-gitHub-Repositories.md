@@ -432,8 +432,12 @@
 117. Brain Unit Society Intelligence (BUSI) - \
     From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations. \ 
     Repository: https://github.com/sizhet/Brain-Unit-Society-Intelligence   
-     
+
 118. Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI) - \
     From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence. \ 
     Repository: https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies
-         
+       
+119. Collective Overreaction and Response Intelligence (CORI) - \
+    From Collective Inertia and Subject Preservation to Differential Archiving, Growing Response Methods, and Multi-Perspective Intelligence Ecology. \
+    Repository: https://github.com/sizhet/Collective-Overreaction-and-Response-Intelligence       
+    
