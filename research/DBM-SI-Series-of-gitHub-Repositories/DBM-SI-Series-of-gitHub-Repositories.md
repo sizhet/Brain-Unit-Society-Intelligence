@@ -440,4 +440,12 @@
 119. Collective Overreaction and Response Intelligence (CORI) - \
     From Collective Inertia and Subject Preservation to Differential Archiving, Growing Response Methods, and Multi-Perspective Intelligence Ecology. \
     Repository: https://github.com/sizhet/Collective-Overreaction-and-Response-Intelligence       
-    
+
+120. Structural Intelligence Research Dependency and Growth Map - \
+    From Research Repositories to Navigable Knowledge Structures, Reusable Engineering Paradigms, Discovery Intelligence Relay, and Open-Ended Collective Intelligence Growth. \
+    Repository: https://github.com/sizhet/Structural-Intelligence-Research-Dependency-and-Growth-Map
+
+121. Growing Reference Intelligence (GRI) - \
+    From Multi-Granularity Reference Construction and Residual Localization to Adaptive Trajectory Response and MTE-Driven Intelligence Evolution. \
+    Repository: https://github.com/sizhet/Growing-Reference-Intelligence
+               
