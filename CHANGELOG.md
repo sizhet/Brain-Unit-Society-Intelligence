@@ -20,6 +20,8 @@ All notable changes to this research repository will be documented here. Version
 **Release status:** Draft; publication date and DOI pending confirmation.  
 **Evidence status:** EV0–EV1 — conceptual proposals, specifications, and analytical designs; no completed comparative experiments claimed.
 
+**DOI:** 10.5281/zenodo.25642854
+
 ### Added — Research foundations
 
 - Introduced Brain Unit Society Intelligence as a candidate research framework for independently growing intelligence units, relationships, cooperation methods, and organizations.

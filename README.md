@@ -237,7 +237,7 @@ Use [CITATION.cff](CITATION.cff) for citation metadata once finalized. Consult [
 **Version:** v0.1.0 (conceptual research collection)  
 **License:** Apache-2.0
 
-**DOI:** TBD
+**DOI:** 10.5281/zenodo.25642854
 
 ---
 
