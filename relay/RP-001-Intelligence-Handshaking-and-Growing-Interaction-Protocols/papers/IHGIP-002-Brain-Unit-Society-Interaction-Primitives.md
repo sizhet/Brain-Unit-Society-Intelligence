@@ -249,4 +249,3 @@ The sixteen primitives provide a candidate operational bridge between communicat
 - [SPEC-003 — Interaction Lifecycle and State Transitions](../specs/SPEC-003-Interaction-Lifecycle-and-State-Transitions.md)
 - [BUSI glossary](../../../GLOSSARY.md)
 
-Planned figures and forward references are subject to final repository reconciliation. The paper is a research proposal, not a certified protocol or an implemented standard.

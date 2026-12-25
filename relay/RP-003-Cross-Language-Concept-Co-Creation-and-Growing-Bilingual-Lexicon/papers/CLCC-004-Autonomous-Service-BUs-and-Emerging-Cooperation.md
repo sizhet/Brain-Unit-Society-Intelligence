@@ -38,7 +38,7 @@ The proposed community contains four members:
 
 ![Four Brain Unit Intelligence Society](../figures/Fig-003-Four-Brain-Unit-Intelligence-Society.png)
 
-*Figure 3. Potential interaction relationships among independent BUs. The planned figure represents possible connections, not a mandatory calling path.*
+*Figure 3. Potential interaction relationships among independent BUs. The figure represents possible connections, not a mandatory calling path.*
 
 Each BU may maintain its own capability profile, qualified methods, perspective mappings, interaction experience, and uncertainty records. Its internal architecture need not be identical to that of another BU. A deterministic terminology service, an LLM-based specialist, and a hybrid structural intelligence system may coexist if their interfaces and evidence conditions are compatible.
 
@@ -165,8 +165,7 @@ The translation BU and publication BU demonstrate how professional responsibilit
 - [CLCC-002 — Cross-Language Concept Co-Creation](CLCC-002-Cross-Language-Concept-Co-Creation.md): semantic residual discovery.
 - [CLCC-003 — Bilingual Lexicon as Semantic Agreement](CLCC-003-Bilingual-Lexicon-as-Semantic-Agreement.md): independent agreement structures.
 - [CLCC-005 — Collective Intelligence Production](CLCC-005-From-Language-Interaction-to-Collective-Intelligence-Production.md): retained intelligence increments.
-- [EX-001 — Four Brain Unit Society Story](../examples/EX-001-Four-Brain-Unit-Society-Story.md) and [EX-003 — DOI Archiving](../examples/EX-003-From-Concept-Co-Creation-to-DOI-Archiving.md): planned illustrative cases.
+- [EX-001 — Four Brain Unit Society Story](../examples/EX-001-Four-Brain-Unit-Society-Story.md) and [EX-003 — DOI Archiving](../examples/EX-003-From-Concept-Co-Creation-to-DOI-Archiving.md): illustrative cases.
 - [IHGIP](../../RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md) and [BME-GMI](../../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md): interaction and reciprocal discovery foundations.
 - MET, FIU, NCII, EFI, DSMEI, and LMSI: related SI research interfaces, not independent validation of the present proposal.
 
-**Release note:** Planned figures and companion documents may not yet exist. Relative links and cross-repository references require final repository review. All scenarios and treatments are proposed; no DOI deposit or experimental execution is reported.

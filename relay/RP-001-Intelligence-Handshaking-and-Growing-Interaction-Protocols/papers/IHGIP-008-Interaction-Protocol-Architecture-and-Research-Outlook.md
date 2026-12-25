@@ -43,7 +43,7 @@ The integration is a responsibility decomposition, not a claim that each paper d
 
 ![BUSI interaction protocol architecture](../figures/Fig-009-BUSI-Interaction-Protocol-Architecture.png)
 
-*Planned Figure 009. The eight layers below are the normative candidate terminology for this research snapshot.*
+*Figure 009. The eight layers below are the normative candidate terminology for this research snapshot.*
 
 | Layer | Name | Responsibility | Representative artifact |
 |---|---|---|---|
@@ -124,7 +124,7 @@ Recursive cooperation requires bounded delegation, explicit responsibility owner
 
 ## 8. Reference interfaces and engineering specifications
 
-| Planned specification | Architecture responsibility |
+| Specification | Architecture responsibility |
 |---|---|
 | [SPEC-001](../specs/SPEC-001-Interaction-Primitives-and-Message-Envelope.md) | Typed primitives, envelope and correlation |
 | [SPEC-002](../specs/SPEC-002-Progressive-Digital-Handshaking-Profile.md) | P0–P5 profiles, evidence and selective disclosure |
@@ -161,7 +161,7 @@ The structural contract defines four obligations: O1, BU-A freezes the research 
 
 If BU-B changes its index convention, the relevant mapping and dependent method may become stale. A reverse dependency index identifies affected records; unaffected records can be reused only when their validity conditions remain satisfied. The revised mapping is qualified before the next execution. If BU-C becomes unavailable, the system must locate an appropriately qualified substitute or report that independent validation cannot be completed. It must not silently treat BU-B's self-verification as equivalent.
 
-The planned EX-003 and EX-004 labs will make these scenarios explicit and compare the cost of repeated cooperation with and without qualified reuse.
+The EX-003 and EX-004 labs will make these scenarios explicit and compare the cost of repeated cooperation with and without qualified reuse.
 
 ## 10. Computational economy and comparative boundaries
 
@@ -207,9 +207,9 @@ Eight open residual families guide future work: primitive adequacy; profile cred
 
 Start with two deterministic units and a minimal typed envelope. Verify primitive transitions, selective disclosure, mapping and explicit failure. Next add negotiation and a structural contract with an obligation graph. Then introduce a contract-to-method adapter and independent verification. Finally run repeated cooperation experiments with persistent partner records, qualified method variants and version perturbations. Expand to multi-party and recursive cooperation only after the smaller cases are understood.
 
-The four planned examples provide increasing scope: EX-001 greeting to qualified interaction; EX-002 mutual exploration to cooperation contract; EX-003 market-pattern research cooperation; EX-004 growing protocol and partner intelligence. The research roadmap must specify baselines, test data, acceptance criteria and reproducibility artifacts before empirical claims are advanced.
+The four examples provide increasing scope: EX-001 greeting to qualified interaction; EX-002 mutual exploration to cooperation contract; EX-003 market-pattern research cooperation; EX-004 growing protocol and partner intelligence. The research roadmap must specify baselines, test data, acceptance criteria and reproducibility artifacts before empirical claims are advanced.
 
-EV0 denotes conceptual proposal; EV1 specification and analytical design; EV2 deterministic conformance evidence; EV3 controlled comparative evidence; EV4 replication and transfer; EV5 sustained operational evidence. A document version increase does not automatically advance evidence status. This paper remains EV0–EV1. Planned figures, specifications and examples require final link and terminology checks.
+EV0 denotes conceptual proposal; EV1 specification and analytical design; EV2 deterministic conformance evidence; EV3 controlled comparative evidence; EV4 replication and transfer; EV5 sustained operational evidence. A document version increase does not automatically advance evidence status. This paper remains EV0–EV1. 
 
 ## 15. Conclusion
 

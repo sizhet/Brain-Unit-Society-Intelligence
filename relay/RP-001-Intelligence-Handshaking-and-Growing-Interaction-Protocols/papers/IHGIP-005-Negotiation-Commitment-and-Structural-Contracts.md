@@ -217,5 +217,3 @@ Negotiation can be studied as the progressive localization and generation of coo
 - [SPEC-004 — Negotiation and Cooperation Contract](../specs/SPEC-004-Negotiation-and-Cooperation-Contract.md)
 - [EX-002 — From Mutual Exploration to Cooperation Contract](../examples/EX-002-From-Mutual-Exploration-to-Cooperation-Contract.md)
 - [BUSI — Negotiation, Commitment and Structural Contracts](../../../papers/BUSI-007-Negotiation-Commitment-and-Structural-Contracts.md)
-
-Forward links and the figure are planned repository assets; verify them during release assembly.

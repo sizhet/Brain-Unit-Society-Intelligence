@@ -211,4 +211,4 @@ If interaction methods can be represented, compared, qualified, retained, and im
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 - [BUSI Glossary](../../../GLOSSARY.md)
 
-*Planned illustration: `../figures/Fig-002-From-Greeting-to-Contract.png`. Forward references are intended for the completed release tree and have not been verified against a complete repository.*
+*Illustration: `../figures/Fig-002-From-Greeting-to-Contract.png`. Forward references are intended for the completed release tree and have not been verified against a complete repository.*

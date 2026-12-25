@@ -17,7 +17,7 @@ Human social interaction contains an often overlooked infrastructure of accumula
 
 ![Candidate progression from greeting to structural cooperation](../figures/Fig-002-From-Greeting-to-Contract.png)
 
-*Figure 2 (planned): Social protocol as a reference for structure-producing intelligence interaction.*
+*Figure 2: Social protocol as a reference for structure-producing intelligence interaction.*
 
 ## 1. The Research Problem
 
@@ -207,4 +207,3 @@ The proposed transition from preprogrammed to growing cooperation is a redistrib
 - [Baselines and related work](../research/BASELINES-AND-RELATED-WORK.md)
 - [Parent BUSI glossary](../../../GLOSSARY.md)
 
-*Planned relative links are retained for repository assembly. Literature verification, figure reconciliation, and complete link checking remain release tasks.*

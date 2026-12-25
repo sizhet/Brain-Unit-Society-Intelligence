@@ -179,7 +179,7 @@ Evidence coordinates EV0–EV5 distinguish conceptual proposal, specification/de
 | RP-007 | Collective Learning and Inheritance | Future |
 | RP-008 | Intelligence Society Laboratory | Future |
 
-See the [Relay index](relay/README.md) and the planned [RP-001 research home](relay/RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md). RP-001 is intended to contain eight papers, six specifications, four examples, five research files, two discussions, nine figures and two introductory documents. The other relays are research invitations, not completed directories.
+See the [Relay index](relay/README.md) and [RP-001 research home](relay/RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md). RP-001 is intended to contain eight papers, six specifications, four examples, five research files, two discussions, nine figures and two introductory documents. The other relays are research invitations, not completed directories.
 
 One Primary Research Home, Multiple Qualified Research Links. Research assets may progress from a research seed DOI (L1), to a specialized relay piece (L2), to an independently qualified research DOI (L3). These asset levels are unrelated to the protocol layer numbers. Promotion requires distinct research responsibility, evidence and publication readiness.
 
@@ -212,7 +212,7 @@ Brain-Unit-Society-Intelligence/
 ├── research/        # 5 research coordination documents
 ├── discussions/     # 2 reconstructed discussions
 ├── figures/         # 9 conceptual illustrations
-├── relay/           # index and planned 36-file RP-001
+├── relay/           # index and 36-file RP-001
 ├── CITATION.cff
 ├── zenodo.json
 ├── LICENSE

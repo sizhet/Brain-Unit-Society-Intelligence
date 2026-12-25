@@ -239,10 +239,8 @@ These tests are proposed, not executed. Deterministic fixtures should establish 
 
 Related research interfaces include MET (Method Evolution and Transfer), FIU composition, DSMEI perspective interaction, SISL secondary structures, NCII conditional inheritance and MTE (Minimal Threshold Evolution). MTE and MET are distinct research concepts.
 
-Open residuals include distributed agreement semantics, concurrent multi-party negotiation, lifecycle projection consistency, bounded recursive cooperation, evidence expiration, recovery of external effects and the empirical cost of qualification. The proposed architecture is EV0–EV1; neither conformance nor comparative advantage has been established. Forward references are planned repository paths and require release-time link checking.
+Open residuals include distributed agreement semantics, concurrent multi-party negotiation, lifecycle projection consistency, bounded recursive cooperation, evidence expiration, recovery of external effects and the empirical cost of qualification. The proposed architecture is EV0–EV1; neither conformance nor comparative advantage has been established. 
 
 ![Candidate interaction lifecycle from greeting to contract](../figures/Fig-002-From-Greeting-to-Contract.png)
-
-*Figure reference: planned illustration; the full lifecycle additionally includes method qualification, authorization, execution, verification and closure.*
 
 **Stable state semantics should support flexible, independently growing interaction methods without weakening qualification, commitment or authority boundaries.**

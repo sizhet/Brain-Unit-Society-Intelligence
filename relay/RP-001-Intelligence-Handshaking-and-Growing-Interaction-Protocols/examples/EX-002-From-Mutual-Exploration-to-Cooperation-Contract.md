@@ -191,7 +191,7 @@ This record must remain Draft until the required agreement, commitments, and qua
 
 ## 11. Obligation Graph and reference procedure
 
-![Structural contract and executable cooperation — planned figure](../figures/Fig-006-Structural-Contract-and-Executable-Cooperation.png)
+![Structural contract and executable cooperation](../figures/Fig-006-Structural-Contract-and-Executable-Cooperation.png)
 
 The obligation graph is a secondary intelligence structure for responsibility coverage and dependency localization:
 
@@ -286,7 +286,7 @@ All twenty tests are proposed, not executed. Acceptance of the MVP requires ever
 
 This example operationalizes IHGIP hypotheses H3 (cooperation localization) and H4 (structural contracts), with H1, H2 and H5 as supporting questions. The laboratory does not isolate all hypotheses simultaneously; targeted ablations are needed to distinguish progressive disclosure, caller-side mapping, and reuse effects.
 
-The primary research interfaces are [IHGIP-005](../papers/IHGIP-005-Negotiation-Commitment-and-Structural-Contracts.md), [SPEC-004](../specs/SPEC-004-Negotiation-and-Cooperation-Contract.md), and [SPEC-003](../specs/SPEC-003-Interaction-Lifecycle-and-State-Transitions.md). The next example, [EX-003](EX-003-Market-Pattern-Research-Cooperation-Lab.md), extends the laboratory to three professional Brain Units, independent statistical validation, and the contract-to-FIU interface. Links and planned figure availability require release-time verification.
+The primary research interfaces are [IHGIP-005](../papers/IHGIP-005-Negotiation-Commitment-and-Structural-Contracts.md), [SPEC-004](../specs/SPEC-004-Negotiation-and-Cooperation-Contract.md), and [SPEC-003](../specs/SPEC-003-Interaction-Lifecycle-and-State-Transitions.md). The next example, [EX-003](EX-003-Market-Pattern-Research-Cooperation-Lab.md), extends the laboratory to three professional Brain Units, independent statistical validation, and the contract-to-FIU interface. 
 
 MET (Method Evolution and Transfer) supplies the proposed separation of method generation, execution and verification. SISL supplies candidate secondary structures for obligation and dependency checking. NCII supplies conditional inheritance principles. MTE (Minimal Threshold Evolution) motivates bounded local changes to negotiation methods, subject to independent qualification. These are proposed research interfaces rather than demonstrated integrations.
 

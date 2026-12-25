@@ -281,7 +281,7 @@ Protocol overhead may exceed benefits for simple tasks. A lower message count is
 - [SPEC-004 — Growing Protocol and Cooperation Method Interface](SPEC-004-Growing-Protocol-and-Cooperation-Method-Interface.md)
 - [RP-001 — Intelligence Handshaking and Growing Interaction Protocols](../relay/RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md)
 
-The parent BUSI specification establishes the common semantic interface. RP-001 is the primary research home for detailed primitive schemas, lifecycle transition tables, protocol adapters, and compatibility experiments. Relative links target the planned repository layout and require verification during release assembly.
+The parent BUSI specification establishes the common semantic interface. RP-001 is the primary research home for detailed primitive schemas, lifecycle transition tables, protocol adapters, and compatibility experiments. 
 
 ## 18. Open residuals
 

@@ -69,7 +69,7 @@ Shared content is also provisional. Agreement on a label or a high similarity sc
 
 ![Concept co-creation and semantic agreement](../figures/Fig-004-Concept-Co-Creation-and-Semantic-Agreement.png)
 
-*Figure 4. Planned conceptual illustration of directional semantic comparison, candidate concept generation, bilingual lexicalization, and semantic agreement. The figure does not prescribe an execution order or report experimental results.*
+*Figure 4. Conceptual illustration of directional semantic comparison, candidate concept generation, bilingual lexicalization, and semantic agreement. The figure does not prescribe an execution order or report experimental results.*
 
 ## 5. Conceptual Residual Discovery
 
@@ -157,12 +157,10 @@ Cross-language concept co-creation proposes a shift from using established langu
 ## Research interfaces
 
 - [CLCC-001 — Story-and-Rules-Based Intelligence Society](CLCC-001-Story-and-Rules-Based-Intelligence-Society.md)
-- [CLCC-003 — Bilingual Lexicon as Semantic Agreement](CLCC-003-Bilingual-Lexicon-as-Semantic-Agreement.md) (planned)
-- [CLCC-004 — Autonomous Service BUs and Emerging Cooperation](CLCC-004-Autonomous-Service-BUs-and-Emerging-Cooperation.md) (planned)
+- [CLCC-003 — Bilingual Lexicon as Semantic Agreement](CLCC-003-Bilingual-Lexicon-as-Semantic-Agreement.md) 
+- [CLCC-004 — Autonomous Service BUs and Emerging Cooperation](CLCC-004-Autonomous-Service-BUs-and-Emerging-Cooperation.md) 
 - [BME-GMI](../../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md)
 - [IHGIP](../../RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md)
 - [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence)
 - [MET](https://github.com/sizhet/Method-Evolution-and-Transfer)
 - [NCII](https://github.com/sizhet/Node-CCC-Intelligence-Inheritance)
-
-Cross-repository links and planned relative assets require release-time verification. No experiment is reported as executed in this paper.

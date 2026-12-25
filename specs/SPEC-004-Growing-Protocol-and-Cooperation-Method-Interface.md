@@ -256,6 +256,4 @@ Open questions include automatic residual localization, compositional qualificat
 - [BUSI-010 — From Collective Intelligence to Collective Learning](../papers/BUSI-010-From-Collective-Intelligence-to-Collective-Learning.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Relative links target the planned repository layout and require release-time verification.
-
 > A growing intelligence society must be able to improve its methods of interaction and cooperation without losing the shared semantics, evidence requirements and governance boundaries that make those methods usable.

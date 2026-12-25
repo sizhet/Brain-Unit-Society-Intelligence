@@ -266,4 +266,4 @@ The proposed architecture remains a candidate for engineering and empirical inve
 - [SPEC-004 — Growing Protocol and Cooperation Method Interface](../specs/SPEC-004-Growing-Protocol-and-Cooperation-Method-Interface.md)
 - [Research relay](../relay/README.md)
 
-*Repository integration note: figure and companion-document links refer to planned v0.1.0 assets and may not resolve until the repository is assembled.*
+*Repository integration note: figure and companion-document links refer to v0.1.0 assets and may not resolve until the repository is assembled.*

@@ -229,4 +229,4 @@ Open questions include primitive minimality, semantic completeness, multi-party 
 
 Stable primitive semantics should enable independently growing interaction methods. A message is not merely a communication event: it may initiate a qualified transformation of an intelligence structure. The transformation, its evidence, its residuals and its authority must remain separately inspectable.
 
-This specification is a research design at EV0–EV1. It does not claim implementation, interoperability certification, security certification or measured computational advantage. Planned links and figure references require repository-wide release verification.
+This specification is a research design at EV0–EV1. It does not claim implementation, interoperability certification, security certification or measured computational advantage. 

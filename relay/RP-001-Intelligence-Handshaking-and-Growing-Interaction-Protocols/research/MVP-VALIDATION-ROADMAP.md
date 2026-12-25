@@ -207,7 +207,7 @@ Primary research interfaces:
 - [EX-004](../examples/EX-004-Growing-Protocol-and-Partner-Intelligence-Lab.md)
 - [Protocol learning specification](../specs/SPEC-006-Protocol-Learning-Qualification-and-Versioning.md)
 
-Planned architecture illustration: [Growing Interaction Protocol Learning](../figures/Fig-007-Growing-Interaction-Protocol-Learning.png). Links to planned assets require final release verification.
+Architecture illustration: [Growing Interaction Protocol Learning](../figures/Fig-007-Growing-Interaction-Protocol-Learning.png). 
 
 Open residuals include primitive adequacy, profile credibility, multilateral negotiation, recursive contract compilation, cross-partner transfer, adversarial interaction and open-ended protocol evolution. These should become independently scoped research increments rather than prerequisites for the first laboratory.
 

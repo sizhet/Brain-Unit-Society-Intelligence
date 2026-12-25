@@ -170,7 +170,7 @@ The eight logical layers are not a mandatory call sequence or physical topology.
 
 ## 11. Complete research asset index
 
-The planned release contains 36 assets: this README, one abstract, eight papers, six specifications, four examples, five research documents, two discussions and nine figures. The following is the intended repository manifest, not a claim that every local link has passed release verification.
+The release contains 36 assets: this README, one abstract, eight papers, six specifications, four examples, five research documents, two discussions and nine figures. The following is the intended repository manifest, not a claim that every local link has passed release verification.
 
 - [README](README.md)
 - [Abstract](ABSTRACT.md)

@@ -16,7 +16,7 @@ Discovering a capable intelligence unit does not establish that it can cooperate
 
 ![Multi-Perspective Cooperation Localization](../figures/Fig-005-Multi-Perspective-Cooperation-Localization.png)
 
-*Figure 1. Candidate architecture; the figure is a planned companion asset.*
+*Figure 1. Candidate architecture.*
 
 ## 1. The localization problem
 
@@ -227,4 +227,3 @@ Cooperation localization is proposed as an intelligence function that progressiv
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 - [BUSI Research Map](../../../RESEARCH-MAP.md)
 
-*Release note: planned companion links require final repository verification. All examples and numerical calculations are illustrative; no completed implementation or comparative experiment is reported.*

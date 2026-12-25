@@ -182,7 +182,7 @@ Retain experimental configurations, model identifiers, task versions, permitted 
 - [EX-002 — Lexicon and Semantic Contract](../examples/EX-002-Candidate-Bilingual-Lexicon-and-Semantic-Contract.md)
 - [EX-003 — DOI Archiving](../examples/EX-003-From-Concept-Co-Creation-to-DOI-Archiving.md)
 - [BME-GMI — Bidirectional Mountain-Echo](../../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md)
-- [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) (planned companion)
+- [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) 
 
 The next research responsibility is to identify open residuals, select a minimal executable experimental environment, and qualify claims incrementally. The purpose is not to force a society to produce eight predetermined intelligence products. It is to discover whether, under defensible constraints, a society can generate useful intelligence that its initial task description did not prescribe.
 

@@ -204,7 +204,7 @@ If the protocol is too costly, retain the direct API fast path and investigate t
 
 RP-001 (IHGIP) owns detailed protocol engineering, compatibility and handshaking validation. RP-002 owns partner learning and dependency maintenance. RP-003 owns collective power localization algorithms. RP-004 owns negotiation, contract-to-method transformation and cooperation learning. RP-005 owns organization methods; RP-006 owns governance; RP-007 owns collective inheritance; RP-008 owns the integrated laboratory and replication program.
 
-Only RP-001 is planned as part of the initial release; RP-002–008 are future research directions. Maintain one primary research home per asset and qualified links across repositories. DSMEI contributes cross-system calling and perspective translation; SISL contributes secondary structures and multi-perspective localization; MET contributes method-learning separation; FIU contributes executable flow and lineage; NCII contributes conditional inheritance; EFI contributes open evolution; MCPMA-2027 supplies a professional domain interface. These are candidate integration responsibilities, not evidence that integrations have already been implemented.
+Only RP-001 is part of the initial release; RP-002–008 are future research directions. Maintain one primary research home per asset and qualified links across repositories. DSMEI contributes cross-system calling and perspective translation; SISL contributes secondary structures and multi-perspective localization; MET contributes method-learning separation; FIU contributes executable flow and lineage; NCII contributes conditional inheritance; EFI contributes open evolution; MCPMA-2027 supplies a professional domain interface. These are candidate integration responsibilities, not evidence that integrations have already been implemented.
 
 ## 17. Release readiness and immediate next steps
 
@@ -220,8 +220,6 @@ Begin with EX-001 and SPEC-001 through SPEC-003. Implement a deterministic messa
 - [SPEC-003 — Structural Cooperation Contract](../specs/SPEC-003-Structural-Cooperation-Contract.md)
 - [SPEC-004 — Growing Protocol and Cooperation Method Interface](../specs/SPEC-004-Growing-Protocol-and-Cooperation-Method-Interface.md)
 - [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md)
-
-All relative references are intended for the planned repository layout and require final release checking.
 
 > The first objective is not to build a society that can evolve everything. It is to build a cooperation structure in which one qualified intelligence increment can be generated, tested, retained or rejected, and then repeated.
 

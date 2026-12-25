@@ -242,4 +242,4 @@ The resulting research direction connects interaction intelligence to partner in
 - [Baselines and related work](../research/BASELINES-AND-RELATED-WORK.md)
 - [Research relay entry](../relay/README.md)
 
-*Research note: relative links and figure references follow the canonical planned BUSI v0.1.0 repository structure; referenced assets may be pending generation.*
+*Research note: relative links and figure references follow the canonical BUSI v0.1.0 repository structure; referenced assets may be pending generation.*

@@ -60,7 +60,7 @@ No completed controlled experiments, measured performance improvements, or valid
 
 ## Open Research Organization
 
-BUSI adopts the principle **Focused Core · Distributed Research · Open Relay · Collective Learning**. The planned v0.1.0 release includes the core research framework and RP-001, Intelligence Handshaking and Growing Interaction Protocols. RP-002 through RP-008 remain future research directions. Each research asset should have one primary research home and multiple qualified research links where appropriate.
+BUSI adopts the principle **Focused Core · Distributed Research · Open Relay · Collective Learning**. The v0.1.0 release includes the core research framework and RP-001, Intelligence Handshaking and Growing Interaction Protocols. RP-002 through RP-008 remain future research directions. Each research asset should have one primary research home and multiple qualified research links where appropriate.
 
 ## Further Reading
 

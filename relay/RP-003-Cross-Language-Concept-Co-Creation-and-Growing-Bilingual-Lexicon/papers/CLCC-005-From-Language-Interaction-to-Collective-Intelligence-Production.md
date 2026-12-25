@@ -15,7 +15,7 @@ A society of Brain Units (BUs) can be investigated not merely as a mechanism for
 
 ![Fig-005 — Collective Intelligence Production](../figures/Fig-005-Collective-Intelligence-Production.png)
 
-*Figure 5. Candidate production and retention relationships, not a mandatory execution sequence. Figure planned for this relay.*
+*Figure 5. Candidate production and retention relationships, not a mandatory execution sequence.*
 
 ## 1. Collective Intelligence Utilization versus Production
 
@@ -142,10 +142,10 @@ Future research should examine multi-language concept formation, conflicting sem
 - [CLCC-002 — Concept Co-Creation](CLCC-002-Cross-Language-Concept-Co-Creation.md): semantic residuals and concept generation.
 - [CLCC-003 — Semantic Agreement](CLCC-003-Bilingual-Lexicon-as-Semantic-Agreement.md): independent agreement structures.
 - [CLCC-004 — Autonomous Service BUs](CLCC-004-Autonomous-Service-BUs-and-Emerging-Cooperation.md): professional initiative and emerging roles.
-- [EX-001 — Four Brain Unit Society Story](../examples/EX-001-Four-Brain-Unit-Society-Story.md), [EX-002 — Candidate Lexicon and Contract](../examples/EX-002-Candidate-Bilingual-Lexicon-and-Semantic-Contract.md), and [EX-003 — DOI Archiving](../examples/EX-003-From-Concept-Co-Creation-to-DOI-Archiving.md): planned illustrative views of the same society.
-- [Claims and Testable Hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md) and [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md): planned qualification and research continuation.
+- [EX-001 — Four Brain Unit Society Story](../examples/EX-001-Four-Brain-Unit-Society-Story.md), [EX-002 — Candidate Lexicon and Contract](../examples/EX-002-Candidate-Bilingual-Lexicon-and-Semantic-Contract.md), and [EX-003 — DOI Archiving](../examples/EX-003-From-Concept-Co-Creation-to-DOI-Archiving.md): illustrative views of the same society.
+- [Claims and Testable Hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md) and [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md): qualification and research continuation.
 
-Cross-research interfaces include BUSI, IHGIP, BME-GMI, DSMEI, LMSI, MET, FIU, NCII, and EFI. These are conceptual research relationships; no external DOI identifiers are asserted here. Planned relative links require repository-level verification before release.
+Cross-research interfaces include BUSI, IHGIP, BME-GMI, DSMEI, LMSI, MET, FIU, NCII, and EFI. These are conceptual research relationships; no external DOI identifiers are asserted here. 
 
 ## Conclusion
 

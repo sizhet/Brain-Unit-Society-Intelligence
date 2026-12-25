@@ -170,8 +170,7 @@ EV0 denotes a conceptual proposal; EV1 specification and analytical design; EV2 
 
 Early pilots can prioritize OR-002 and OR-003 using bounded concept and semantic cases, OR-005 using explicit structural changes, and OR-001 using matched autonomy baselines. OR-008 and OR-009 can then examine whether retained assets and methods improve future performance. This is a suggested research scheduling strategy, not a compulsory social interaction sequence. Sample sizes, reviewer criteria and quantitative thresholds should be established before confirmatory experiments, with exploratory results clearly labeled.
 
-No experiment is reported as executed here. No DOI registration, participant commitment or publication authorization is implied. The Mountain-Echo example uses an existing SI concept and cannot establish autonomous conceptual novelty. External repository identifiers and planned links should be checked before release.
-
+No experiment is reported as executed here. No DOI registration, participant commitment or publication authorization is implied. The Mountain-Echo example uses an existing SI concept and cannot establish autonomous conceptual novelty. 
 ## 15. Outlook
 
 The most valuable outcome of CLCC-GBL may not be a larger bilingual dictionary alone, but a better understanding of how independent intelligences discover and produce useful structures together. The society may retain qualified concepts, agreements, relationships and methods, while preserving unresolved differences as seeds for further research.

@@ -192,4 +192,3 @@ The aim is not to simulate every feature of human life or attribute human consci
 - [BME-GMI](../../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md)
 - [Claims and Testable Hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md)
 
-*Repository-relative links follow the planned release structure. Companion examples, research documents, and the figure may still be pending generation; verify links during release preparation.*

@@ -247,7 +247,7 @@ Retain raw logs, configuration hashes, random seeds, versioned methods, qualific
 
 ## 18. Research responsibility and open boundaries
 
-The parent BUSI register owns H01–H10. RP-001 specializes interaction protocol experiments; RP-002 partner learning; RP-003 collective power localization; RP-004 contracts and cooperation methods; RP-005 organization learning; RP-006 governance; RP-007 collective inheritance; RP-008 integrated laboratory design. Only RP-001 is included as a specialized relay in the planned initial release; the others remain future research directions.
+The parent BUSI register owns H01–H10. RP-001 specializes interaction protocol experiments; RP-002 partner learning; RP-003 collective power localization; RP-004 contracts and cooperation methods; RP-005 organization learning; RP-006 governance; RP-007 collective inheritance; RP-008 integrated laboratory design. Only RP-001 is included as a specialized relay in the initial release; the others remain future research directions.
 
 Related files: [Guiding Principles](GUIDING-PRINCIPLES.md), [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md), [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md), and [Reference Architecture](../papers/BUSI-012-BUSI-Reference-Architecture-and-Research-Outlook.md). Relative references are intended for the assembled repository and require release-time verification.
 

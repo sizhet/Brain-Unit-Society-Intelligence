@@ -232,7 +232,7 @@ Existing API discovery, agent communication protocols, semantic interoperability
 
 This paper fixes the BUSI-level architecture and its intelligence responsibility boundaries. [BUSI-003](BUSI-003-Brain-Unit-Society-Interaction-Primitives.md) supplies candidate primitives; [BUSI-005](BUSI-005-Growing-Partner-Intelligence.md) develops persistent relational intelligence; [BUSI-006](BUSI-006-From-Simple-Queries-to-Collective-Power.md) develops collective power localization; [SPEC-002](../specs/SPEC-002-Digital-Handshaking-and-Partner-Profile.md) supplies candidate engineering records and interfaces.
 
-The specialized [RP-001 — IHGIP](../relay/RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md) research package is intended to develop detailed disclosure algorithms, protocol state transitions, mapping adapters, compatibility testing, and protocol-learning experiments. These planned links may become active as repository assets are generated.
+The specialized [RP-001 — IHGIP](../relay/RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md) research package is intended to develop detailed disclosure algorithms, protocol state transitions, mapping adapters, compatibility testing, and protocol-learning experiments. 
 
 Related SI research homes include DSMEI for cross-system calling and perspective translation, SISL for multi-perspective localization and secondary intelligence structures, NCII for conditional inheritance, MET for method learning, and FIU for executable cooperation structures. BUSI integrates their responsibilities rather than replacing their original research scopes.
 

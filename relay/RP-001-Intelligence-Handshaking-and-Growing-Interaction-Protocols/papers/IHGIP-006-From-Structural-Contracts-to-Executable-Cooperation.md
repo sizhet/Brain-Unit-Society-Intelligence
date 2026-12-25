@@ -17,7 +17,7 @@ A negotiated structural cooperation contract identifies shared objectives, oblig
 
 ![Structural contract and executable cooperation](../figures/Fig-006-Structural-Contract-and-Executable-Cooperation.png)
 
-*Planned Figure 006. The illustration should preserve the distinction between contract qualification, method generation, method qualification, authorization, execution and verification.*
+*Figure 006. The illustration should preserve the distinction between contract qualification, method generation, method qualification, authorization, execution and verification.*
 
 ## 1. The problem after contract formation
 
@@ -233,7 +233,7 @@ The architecture supports IHGIP H4 (structural contract effectiveness), H5 (part
 
 Open questions include the completeness of obligation coverage, automatic method synthesis under uncertain capabilities, verification independence, cross-contract transfer, multi-party recovery, recursive FIU composition and the economics of qualification. Existing workflow engines, service composition, contract-based design and multi-agent planning provide important comparison families. A formal related-work review and priority assessment remain pending.
 
-Further engineering detail belongs in [SPEC-005](../specs/SPEC-005-Contract-to-FIU-and-Calling-Path-Adapter.md), the [market-pattern cooperation lab](../examples/EX-003-Market-Pattern-Research-Cooperation-Lab.md) and [IHGIP-007](IHGIP-007-Growing-Interaction-Protocol-Intelligence.md). These are planned repository links pending completion.
+Further engineering detail belongs in [SPEC-005](../specs/SPEC-005-Contract-to-FIU-and-Calling-Path-Adapter.md), the [market-pattern cooperation lab](../examples/EX-003-Market-Pattern-Research-Cooperation-Lab.md) and [IHGIP-007](IHGIP-007-Growing-Interaction-Protocol-Intelligence.md). 
 
 ## 15. Conclusion
 

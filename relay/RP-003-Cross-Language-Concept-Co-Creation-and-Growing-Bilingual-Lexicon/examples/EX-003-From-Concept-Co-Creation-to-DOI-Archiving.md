@@ -13,8 +13,6 @@ This example extends the four-Brain-Unit society story from cross-language conce
 
 ![Candidate collective intelligence production relationships](../figures/Fig-005-Collective-Intelligence-Production.png)
 
-*Planned figure: conceptual relationships, not an execution trace or measured result.*
-
 ## 1. Research Products Emerging from Social Interaction
 
 Consider the community introduced in [EX-001](EX-001-Four-Brain-Unit-Society-Story.md). BU-A specializes in Chinese conceptual research, BU-B in English conceptual research, BU-C in translation and semantic mediation, and BU-D in research publication and archiving. Their specializations describe available capabilities, not permanent restrictions on social roles. Each participant may initiate, decline, or revise cooperation within its authority and resource limits.
@@ -177,8 +175,8 @@ A retained archive may become a Given Structure for a later social activity. Its
 - [EX-002 — Candidate Bilingual Lexicon and Semantic Contract](EX-002-Candidate-Bilingual-Lexicon-and-Semantic-Contract.md)
 - [CLCC-004 — Autonomous Service BUs and Emerging Cooperation](../papers/CLCC-004-Autonomous-Service-BUs-and-Emerging-Cooperation.md)
 - [CLCC-005 — From Language Interaction to Collective Intelligence Production](../papers/CLCC-005-From-Language-Interaction-to-Collective-Intelligence-Production.md)
-- [Claims and testable hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md) (planned)
-- [Open residuals and relay](../research/OPEN-RESIDUALS-AND-RELAY.md) (planned)
+- [Claims and testable hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md) 
+- [Open residuals and relay](../research/OPEN-RESIDUALS-AND-RELAY.md) 
 
 ## Closing perspective
 

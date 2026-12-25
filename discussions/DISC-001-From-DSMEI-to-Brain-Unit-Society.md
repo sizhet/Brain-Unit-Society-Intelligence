@@ -175,7 +175,7 @@ The two research projects should reinforce one another without being collapsed i
 
 The agreed research organization follows the principle of one primary research home and multiple qualified research links. The BUSI core retains common semantics, architecture, hypotheses, and representative examples. Specialized research is distributed through Relay Pieces.
 
-RP-001, Intelligence Handshaking and Growing Interaction Protocols (IHGIP), is included in the planned initial release. RP-002 through RP-008 remain future research directions covering partner intelligence, collective power localization, contracts and cooperation methods, organization, governance, collective learning, and the intelligence society laboratory.
+RP-001, Intelligence Handshaking and Growing Interaction Protocols (IHGIP), is included in the initial release. RP-002 through RP-008 remain future research directions covering partner intelligence, collective power localization, contracts and cooperation methods, organization, governance, collective learning, and the intelligence society laboratory.
 
 This arrangement is itself an illustrative analogy for distributed research and collective learning. It is not empirical proof of the proposed intelligence society architecture.
 
@@ -255,5 +255,3 @@ The long-term research vision is a society of independently growing intelligence
 - [DISC-002 — Historical Analogies and Social Protocol ABC](DISC-002-Historical-Analogies-and-Social-Protocol-ABC.md)
 
 ![BUSI overview](../figures/Fig-001-BUSI-Overview.png)
-
-*Figure reference: planned repository asset; the image is not embedded in this Markdown file.*

@@ -306,4 +306,3 @@ The next step is to establish progressive digital handshaking and caller-side pe
 - [SPEC-001 — Interaction Primitives and Protocol Lifecycle](../specs/SPEC-001-Interaction-Primitives-and-Protocol-Lifecycle.md)
 - [Research Relay Index](../relay/README.md)
 
-*Repository references identify planned assets in the v0.1.0 research blueprint; some may not yet exist during staged generation.*

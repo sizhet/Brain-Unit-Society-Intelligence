@@ -46,7 +46,7 @@ These structures have separate lifecycles. A method may serve several contracts 
 
 ![Candidate contract-to-method architecture](../figures/Fig-006-Structural-Contract-and-Executable-Cooperation.png)
 
-*Figure reference reserved for the planned IHGIP illustration.*
+*Figure reference reserved for the IHGIP illustration.*
 
 ## 4. Adapter input and output contract
 
@@ -229,7 +229,7 @@ All tests below are proposed and unexecuted.
 
 ## 15. Dependencies, open residuals and closing principle
 
-Primary dependencies: [SPEC-001](SPEC-001-Interaction-Primitives-and-Message-Envelope.md), [SPEC-002](SPEC-002-Progressive-Digital-Handshaking-Profile.md), [SPEC-003](SPEC-003-Interaction-Lifecycle-and-State-Transitions.md), [SPEC-004](SPEC-004-Negotiation-and-Cooperation-Contract.md), and [IHGIP-006](../papers/IHGIP-006-From-Structural-Contracts-to-Executable-Cooperation.md). The planned [SPEC-006](SPEC-006-Protocol-Learning-Qualification-and-Versioning.md) extends retention and version management.
+Primary dependencies: [SPEC-001](SPEC-001-Interaction-Primitives-and-Message-Envelope.md), [SPEC-002](SPEC-002-Progressive-Digital-Handshaking-Profile.md), [SPEC-003](SPEC-003-Interaction-Lifecycle-and-State-Transitions.md), [SPEC-004](SPEC-004-Negotiation-and-Cooperation-Contract.md), and [IHGIP-006](../papers/IHGIP-006-From-Structural-Contracts-to-Executable-Cooperation.md). [SPEC-006](SPEC-006-Protocol-Learning-Qualification-and-Versioning.md) extends retention and version management.
 
 Open residuals include automatic coverage proof for complex obligations, semantic equivalence across heterogeneous FIUs, multi-party resource allocation, bounded recursive cooperation, independent verification at scale and transfer of cooperation methods across contracts. The proposed adapter supports the IHGIP H4 and H6 research directions but does not establish their empirical validity. Comparative testing and cross-file consistency checks remain necessary.
 

@@ -208,4 +208,3 @@ The remaining research is distributed across the IHGIP papers, specifications, e
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 
-**Editorial note:** This is an English reconstruction and extension of the research discussion, not a verbatim transcript. Linked future assets are planned references. Suggested figure: `../figures/Fig-008-Stable-Protocol-Skeleton-and-Learnable-Extensions.png`. Evidence remains EV0–EV1; implementation and comparative validation are pending.

@@ -47,7 +47,7 @@ The agreement is thus about a scoped interpretation, not a declaration that two 
 
 ![Concept co-creation and semantic agreement](../figures/Fig-004-Concept-Co-Creation-and-Semantic-Agreement.png)
 
-*Figure 004 is a planned conceptual illustration. It represents possible relationships, not an obligatory execution sequence.*
+*Figure 004 is a conceptual illustration. It represents possible relationships, not an obligatory execution sequence.*
 
 ## 3. Conceptual Boundaries and Semantic Residuals
 
@@ -189,4 +189,3 @@ This research inherits the interaction infrastructure of IHGIP, the reciprocal d
 - [BME-GMI](../../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md)
 - [IHGIP](../../RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md)
 
-Relative links follow the planned repository layout; pending assets require release-time verification. All mechanisms, examples and hypotheses in this paper remain at EV0–EV1. No empirical improvement, autonomous concept discovery, executed contract or DOI registration is claimed.

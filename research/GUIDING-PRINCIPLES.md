@@ -209,8 +209,6 @@ The charter applies to all Relay Pieces, but their specialized methods may chall
 - [Research map](../RESEARCH-MAP.md)
 - [Relay index](../relay/README.md)
 
-References follow the planned repository layout. Their availability and consistency must be checked during release assembly.
-
 ## 13. Closing research orientation
 
 > Intelligence is not only a potential property of individual units. It can also grow in the qualified relationships, cooperation methods, and organizations among them.

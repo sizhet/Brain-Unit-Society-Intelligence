@@ -134,7 +134,7 @@ FIUs and Calling Paths may emerge from social activity and later become reusable
 - [Claims and Testable Hypotheses](research/CLAIMS-AND-TESTABLE-HYPOTHESES.md)
 - [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md)
 
-The planned RP-003 inventory comprises this README, five papers, three examples, two research documents, and five figures: sixteen assets. The examples are illustrative designs, not executed experiments. No DOI registration or actual publication authorization is implied.
+RP-003 inventory comprises this README, five papers, three examples, two research documents, and five figures: sixteen assets. The examples are illustrative designs, not executed experiments. No DOI registration or actual publication authorization is implied.
 
 ## 9. Research validation
 

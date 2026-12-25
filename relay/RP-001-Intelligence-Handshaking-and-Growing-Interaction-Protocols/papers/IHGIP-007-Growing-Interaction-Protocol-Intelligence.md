@@ -220,5 +220,3 @@ The research goal is not protocol change for its own sake. It is measurable impr
 - [SPEC-006 — Protocol Learning, Qualification and Versioning](../specs/SPEC-006-Protocol-Learning-Qualification-and-Versioning.md)
 - [EX-004 — Growing Protocol and Partner Intelligence Lab](../examples/EX-004-Growing-Protocol-and-Partner-Intelligence-Lab.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
-
-Future asset links and figures are planned repository references and require final release verification.

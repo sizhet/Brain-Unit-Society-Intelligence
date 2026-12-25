@@ -220,7 +220,7 @@ These tests are proposed acceptance criteria, not executed results. Any authoriz
 
 A future implementation should retain a manifest containing code revision, protocol and method versions, participant configurations, fixture generator, seeds, perturbation schedule, authorization policy, cost accounting rules and evaluation plan. Export redacted episode traces, candidate qualification reports, registry lineage, invalidation events and aggregate metrics. Keep training and evaluation artifacts separate. An independent researcher should be able to reconstruct the comparisons without access to private partner disclosures.
 
-Related assets: [EX-003](EX-003-Market-Pattern-Research-Cooperation-Lab.md), [SPEC-002](../specs/SPEC-002-Progressive-Digital-Handshaking-Profile.md), [SPEC-005](../specs/SPEC-005-Contract-to-FIU-and-Calling-Path-Adapter.md), [SPEC-006](../specs/SPEC-006-Protocol-Learning-Qualification-and-Versioning.md), and [IHGIP-007](../papers/IHGIP-007-Growing-Interaction-Protocol-Intelligence.md). The figure and cross-file references are planned repository-relative links requiring release verification.
+Related assets: [EX-003](EX-003-Market-Pattern-Research-Cooperation-Lab.md), [SPEC-002](../specs/SPEC-002-Progressive-Digital-Handshaking-Profile.md), [SPEC-005](../specs/SPEC-005-Contract-to-FIU-and-Calling-Path-Adapter.md), [SPEC-006](../specs/SPEC-006-Protocol-Learning-Qualification-and-Versioning.md), and [IHGIP-007](../papers/IHGIP-007-Growing-Interaction-Protocol-Intelligence.md).
 
 ## 15. Closing principle and open residuals
 

@@ -187,4 +187,3 @@ The next example, [EX-003](EX-003-From-Concept-Co-Creation-to-DOI-Archiving.md),
 - [CLCC-005 — Collective Intelligence Production](../papers/CLCC-005-From-Language-Interaction-to-Collective-Intelligence-Production.md)
 - [RP-002 — Bidirectional Mountain-Echo](../../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md)
 
-**Release note:** All structures are illustrative candidates. Figure and future-document references follow the planned repository layout and require release-time verification. No empirical performance, actual participant commitment, or publication event is asserted.

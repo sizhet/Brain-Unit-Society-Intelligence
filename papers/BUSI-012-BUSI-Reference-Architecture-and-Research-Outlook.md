@@ -278,4 +278,3 @@ The future of AI may include growing societies of independently developing intel
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Relay research](../relay/README.md)
 
-*Editorial note: Figure and companion-document links target the planned repository layout. Their availability must be checked during release assembly. All architecture elements and experimental treatments are proposals unless separately supported by recorded validation evidence.*

@@ -145,8 +145,8 @@ The literature review is selective. Further work should examine commitment-based
 
 - [Claims and Evidence](CLAIMS-AND-EVIDENCE.md)
 - [Testable Hypotheses](TESTABLE-HYPOTHESES.md)
-- [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) (planned companion)
-- [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) (planned companion)
+- [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) 
+- [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md) 
 - [Protocol Learning, Qualification and Versioning](../specs/SPEC-006-Protocol-Learning-Qualification-and-Versioning.md)
 - [Growing Protocol and Partner Intelligence Lab](../examples/EX-004-Growing-Protocol-and-Partner-Intelligence-Lab.md)
 

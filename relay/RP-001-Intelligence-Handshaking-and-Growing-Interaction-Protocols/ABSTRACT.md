@@ -140,7 +140,7 @@ These connections identify research interfaces, not evidence that all mechanisms
 
 ## 10. Research assets and open relay
 
-The planned RP-001 package contains 36 assets: two root documents, eight papers, six specifications, four examples, five research documents, two discussions, and nine figures. Its independent research responsibility may eventually qualify it for a separate DOI, but that transition is neither automatic nor claimed in the initial BUSI release.
+The RP-001 package contains 36 assets: two root documents, eight papers, six specifications, four examples, five research documents, two discussions, and nine figures. Its independent research responsibility may eventually qualify it for a separate DOI, but that transition is neither automatic nor claimed in the initial BUSI release.
 
 The principal open residuals concern primitive adequacy, disclosure credibility, multi-party negotiation, automatic contract revision, contract-to-method transformation, protocol learning transfer, adversarial interaction, and autonomous protocol emergence.
 
@@ -158,5 +158,5 @@ IHGIP is an architecture proposal and engineering research program. Its initial 
 - [BUSI glossary](../../GLOSSARY.md)
 - [BUSI research map](../../RESEARCH-MAP.md)
 - [BUSI relay index](../README.md)
-- [IHGIP research entry](README.md) — planned companion document.
+- [IHGIP research entry](README.md)
 

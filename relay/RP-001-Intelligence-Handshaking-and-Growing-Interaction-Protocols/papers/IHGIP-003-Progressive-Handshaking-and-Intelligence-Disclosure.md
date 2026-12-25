@@ -17,7 +17,7 @@ Independent Brain Units cannot be expected to possess identical professional voc
 
 ![Progressive handshaking and disclosure](../figures/Fig-004-Progressive-Handshaking-and-Disclosure.png)
 
-*Figure 4. Planned illustration of the six disclosure profiles, offline preparation, online selection, and qualified reuse.*
+*Figure 4. Illustration of the six disclosure profiles, offline preparation, online selection, and qualified reuse.*
 
 ## 1. The problem of mutual understanding
 
@@ -221,4 +221,3 @@ The central research opportunity is to separate the growth of professional intel
 - [SPEC-002 — Progressive Digital Handshaking Profile](../specs/SPEC-002-Progressive-Digital-Handshaking-Profile.md)
 - [EX-004 — Growing Protocol and Partner Intelligence Lab](../examples/EX-004-Growing-Protocol-and-Partner-Intelligence-Lab.md)
 
-**Research note:** This document is a candidate research architecture. The figure and future repository links are planned assets. No comparative experiments, deployed implementation, formal protocol conformance, or literature-priority claims are asserted.

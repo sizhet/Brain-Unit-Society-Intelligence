@@ -33,7 +33,7 @@ These levels describe research organization, not runtime protocol layers or evid
 
 ## 3. Relay registry
 
-| ID | Research direction | Primary residuals | Hypotheses addressed | Planned release scope |
+| ID | Research direction | Primary residuals | Hypotheses addressed | Release scope |
 |---|---|---|---|---|
 | RP-001 | Intelligence Handshaking and Growing Interaction Protocols (IHGIP) | OR-001, 002, 009, 018 | H02, H03, H07 | Included in v0.1.0 plan |
 | RP-002 | Partner Intelligence Learning | OR-003, 004 | H03, H04, H09 | Future |
@@ -50,7 +50,7 @@ OR-020 (research organization as collective learning) remains a BUSI core respon
 
 **Subtitle:** From Greeting and Mutual Understanding to Negotiation, Structural Contracts, and Growing Cooperation Intelligence.
 
-**Entry:** [RP-001 IHGIP](RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md) (planned path; becomes navigable when the relay is assembled).
+**Entry:** [RP-001 IHGIP](RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md).
 
 IHGIP develops the interaction foundations of BUSI. Its five principal responsibilities are interaction primitives, progressive handshaking, cooperation localization, negotiation and structural contracts, and protocol method learning.
 
@@ -64,7 +64,7 @@ The stable public protocol skeleton should support independently learnable local
 
 IHGIP uses the parent vocabulary of sixteen candidate interaction primitives and six disclosure profiles P0–P5. It distinguishes agreement, commitment, contract formation, method qualification, and execution authorization. It does not claim that the primitive set is minimal or complete.
 
-### Planned specialized assets
+### Specialized assets
 
 | Asset family | Count | Responsibility |
 |---|---:|---|
@@ -193,7 +193,7 @@ Contributors may propose a counterexample, reproduce a test, improve a specifica
 
 ## 14. Release boundary and outlook
 
-The planned BUSI v0.1.0 scope consists of 46 core files and 36 RP-001 files, totaling 82 files. The parent relay README belongs to the core count. RP-002 through RP-008 are research directions only; no empty directories or separate release metadata are required for them. RP-001 inherits the parent release and license arrangements, subject to final verification.
+The BUSI v0.1.0 scope consists of 46 core files and 36 RP-001 files, totaling 82 files. The parent relay README belongs to the core count. RP-002 through RP-008 are research directions only; no empty directories or separate release metadata are required for them. RP-001 inherits the parent release and license arrangements, subject to final verification.
 
 This document describes the agreed release plan, not a verified inventory. The RP-001 link, figure, metadata, and all cross-file references require checking after assembly. No experimental results or independent DOI identifiers are asserted here.
 

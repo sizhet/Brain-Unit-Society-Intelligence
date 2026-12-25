@@ -14,7 +14,7 @@ All notable changes to this research repository will be documented here. Version
 - Implement deterministic conformance tests and the minimum viable qualified cooperation laboratory.
 - Establish reproducible comparative experiments, including optimized existing baselines and negative cases.
 
-## [0.1.0] — Initial research snapshot (planned)
+## [0.1.0] — Initial research snapshot 
 
 **Research date:** 2026-12-19  
 **Release status:** Draft; publication date and DOI pending confirmation.  

@@ -175,7 +175,7 @@ The next research opportunity is to observe how independently capable units gene
 
 This Relay Piece does not assert that digital units possess subjective understanding, feelings or human social experience. Mutual intelligence is used operationally to denote observable, qualified capabilities and retained relational structures. Its usefulness must be established through evidence rather than anthropomorphic analogy.
 
-The parent [BUSI research map](../../RESEARCH-MAP.md) and [Relay index](../README.md) provide the wider research context. The planned companion links and external repository locator require verification during release integration. No independent DOI, implementation release or experimental validation is implied by this document.
+The parent [BUSI research map](../../RESEARCH-MAP.md) and [Relay index](../README.md) provide the wider research context. 
 
 **From calling each other's intelligence to growing intelligence in each other.**
 

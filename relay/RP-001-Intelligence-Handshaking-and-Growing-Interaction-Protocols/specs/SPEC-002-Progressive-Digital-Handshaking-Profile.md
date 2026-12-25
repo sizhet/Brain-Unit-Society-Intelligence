@@ -11,8 +11,6 @@
 
 ![Progressive Handshaking and Disclosure](../figures/Fig-004-Progressive-Handshaking-and-Disclosure.png)
 
-*Figure reference reserved for the planned release asset.*
-
 ## 1. Purpose and scope
 
 This specification defines a candidate digital handshaking interface through which independently evolving Brain Units (BUs) can discover, understand, qualify and selectively reuse knowledge of one another. It complements SPEC-001 rather than introducing additional public interaction primitives. Its primary research basis is IHGIP-003, with cooperation localization developed in IHGIP-004.

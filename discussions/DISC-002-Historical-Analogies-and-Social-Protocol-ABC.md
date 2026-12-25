@@ -198,7 +198,7 @@ The following statements summarize the reconstructed discussion's candidate insi
 
 The discussion motivates a focused BUSI core and a specialized research relay. The core maintains common concepts, architecture, hypotheses and cross-domain experiments. RP-001, Intelligence Handshaking and Growing Interaction Protocols (IHGIP), develops the interaction primitives, progressive disclosure, cooperation localization, negotiation and protocol learning mechanisms in greater engineering depth.
 
-RP-001 is included in the planned initial release. RP-002 through RP-008 remain future research directions, with primary responsibilities for partner intelligence, collective power localization, contracts and cooperation methods, organization intelligence, governance, collective learning and the intelligence society laboratory respectively.
+RP-001 is included in the initial release. RP-002 through RP-008 remain future research directions, with primary responsibilities for partner intelligence, collective power localization, contracts and cooperation methods, organization intelligence, governance, collective learning and the intelligence society laboratory respectively.
 
 The allocation follows the principle of one primary research home and multiple qualified research links. It avoids unnecessary duplication while preserving cross-project inheritance. The specialized relay is not yet an independently validated protocol standard.
 
@@ -221,4 +221,3 @@ The central opportunity is to make the intelligence of interaction and cooperati
 
 ---
 
-*Archival status: reconstructed discussion, not a transcript. Figures and repository-relative links are planned release assets and require integration checking. No experiments were executed for this document.*

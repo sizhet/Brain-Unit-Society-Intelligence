@@ -199,7 +199,7 @@ Evidence levels: EV0 conceptual proposal; EV1 specification and analytical desig
 
 | Relay | Primary research home | Open residuals | Release scope |
 |---|---|---|---|
-| RP-001 | Intelligence Handshaking and Growing Interaction Protocols (IHGIP) | OR-001, 002, 009, 018 | Included in planned v0.1.0 |
+| RP-001 | Intelligence Handshaking and Growing Interaction Protocols (IHGIP) | OR-001, 002, 009, 018 | Included in v0.1.0 |
 | RP-002 | Partner Intelligence Learning | OR-003, 004 | Future |
 | RP-003 | Collective Power Localization | OR-005, 006 | Future |
 | RP-004 | Negotiation, Contracts and Cooperation Method Learning | OR-007, 008, 010 | Future |
@@ -209,7 +209,7 @@ Evidence levels: EV0 conceptual proposal; EV1 specification and analytical desig
 | RP-008 | Intelligence Society Laboratory | OR-017, 019 | Future |
 | BUSI Core | Research organization as collective learning | OR-020 | Included |
 
-See [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md), [Relay Index](relay/README.md), and the planned [IHGIP research home](relay/RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md).
+See [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md), [Relay Index](relay/README.md), and [IHGIP research home](relay/RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md).
 
 Research asset levels are L1 Research Seed DOI, L2 Research Relay Piece, and L3 Independent Research DOI. Promotion to L3 requires independent research value, coherent scope, traceable evidence and publication readiness. A DOI identifies a research asset; it does not certify scientific validity.
 
@@ -244,7 +244,7 @@ These are conceptual interfaces. Compatibility, implementation availability and 
 
 ## 15. Release scope and maintenance
 
-The planned initial release comprises 46 core files and 36 RP-001 files, for 82 files in total. RP-002–008 remain future research directions. This count is a planning coordinate, not an audited inventory. The root [Glossary](GLOSSARY.md) provides terminology; [Abstract](ABSTRACT.md) provides the concise research statement.
+The initial release comprises 46 core files and 36 RP-001 files, for 82 files in total. RP-002–008 remain future research directions. This count is a planning coordinate, not an audited inventory. The root [Glossary](GLOSSARY.md) provides terminology; [Abstract](ABSTRACT.md) provides the concise research statement.
 
 Before release, reconcile all figure labels with the canonical textual coordinates, especially P0–P5 disclosure profiles, G0–G6 growth coordinates, the six localization perspectives and contract-to-method qualification. Illustrative diagrams must not override normative definitions. Verify relative links, release metadata and actual file counts against the assembled repository. The complete repository has not been inspected for this map.
 

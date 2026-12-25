@@ -162,7 +162,7 @@ A reverse dependency index SHOULD identify obligations and evidence affected by 
 
 ![Structural contract and executable cooperation](../figures/Fig-006-Structural-Contract-and-Executable-Cooperation.png)
 
-*Figure reference reserved for the planned illustration. The obligation graph specifies what must be covered; SPEC-005 addresses how it can be executed.*
+*Figure reference reserved for the illustration. The obligation graph specifies what must be covered; SPEC-005 addresses how it can be executed.*
 
 ## 10. Lifecycle, revision and withdrawal
 
@@ -254,7 +254,7 @@ Tests are proposed acceptance criteria, not passed results. Implementations shou
 
 ## 15. Dependencies, open residuals and closing principle
 
-Upstream: [SPEC-001](SPEC-001-Interaction-Primitives-and-Message-Envelope.md), [SPEC-002](SPEC-002-Progressive-Digital-Handshaking-Profile.md), [SPEC-003](SPEC-003-Interaction-Lifecycle-and-State-Transitions.md), and [IHGIP-005](../papers/IHGIP-005-Negotiation-Commitment-and-Structural-Contracts.md). Downstream: [SPEC-005](SPEC-005-Contract-to-FIU-and-Calling-Path-Adapter.md) and [SPEC-006](SPEC-006-Protocol-Learning-Qualification-and-Versioning.md). Links describe the planned repository structure and require release-time verification.
+Upstream: [SPEC-001](SPEC-001-Interaction-Primitives-and-Message-Envelope.md), [SPEC-002](SPEC-002-Progressive-Digital-Handshaking-Profile.md), [SPEC-003](SPEC-003-Interaction-Lifecycle-and-State-Transitions.md), and [IHGIP-005](../papers/IHGIP-005-Negotiation-Commitment-and-Structural-Contracts.md). Downstream: [SPEC-005](SPEC-005-Contract-to-FIU-and-Calling-Path-Adapter.md) and [SPEC-006](SPEC-006-Protocol-Learning-Qualification-and-Versioning.md). 
 
 Open residuals include multi-party agreement policies, incentive conflicts, privacy-preserving negotiation, distributed reservation consistency, contract equivalence, verification independence and the contract-to-method transformation. Existing negotiation and contract-net approaches should be included in comparative research; no novelty priority or superiority is asserted here.
 

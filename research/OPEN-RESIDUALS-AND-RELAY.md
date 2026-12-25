@@ -149,7 +149,7 @@ The BUSI repository itself uses distributed research homes, shared interfaces an
 
 | Relay | Research responsibility | Initial release status |
 |---|---|---|
-| RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) | Interaction primitives, disclosure, protocol lifecycle and learning | Included in planned v0.1.0 scope |
+| RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) | Interaction primitives, disclosure, protocol lifecycle and learning | Included in v0.1.0 scope |
 | RP-002 — Partner Intelligence Learning | Directional partner knowledge, mapping and inheritance | Future research |
 | RP-003 — Collective Power Localization | Multi-perspective search, complementarity and composition | Future research |
 | RP-004 — Negotiation, Contracts and Cooperation Method Learning | Negotiation, obligations, contract adapters and methods | Future research |
@@ -157,8 +157,6 @@ The BUSI repository itself uses distributed research homes, shared interfaces an
 | RP-006 — Intelligence Society Governance | Authority, accountability, verification and adversarial resilience | Future research |
 | RP-007 — Collective Learning and Inheritance | Intelligence increments, lineage and intergenerational transfer | Future research |
 | RP-008 — Intelligence Society Laboratory | Reproducible experiments, ablations, benchmarks and transfer | Future research |
-
-The inclusion of RP-001 refers to planned repository scope, not completed implementation. Other relay identifiers reserve research responsibilities without implying that corresponding directories or publications already exist.
 
 ## 10. Relay qualification and lifecycle
 

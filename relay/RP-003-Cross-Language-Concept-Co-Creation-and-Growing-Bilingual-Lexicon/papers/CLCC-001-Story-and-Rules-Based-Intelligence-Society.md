@@ -77,7 +77,7 @@ A narrative can illustrate one possible trajectory: the translation BU notices a
 
 ![Figure 2 — Story-and-Rules paradigm: given infrastructure, emerging cooperation, and qualified retention.](../figures/Fig-002-Story-and-Rules-Paradigm.png)
 
-*Planned conceptual illustration; the textual distinctions in this paper govern interpretation. The figure is not experimental evidence.*
+*Conceptual illustration; the textual distinctions in this paper govern interpretation. The figure is not experimental evidence.*
 
 Three categories help explain where the intelligence of social organization resides.
 
@@ -161,5 +161,3 @@ An intelligence society should be structurally supported, socially open, individ
 - [CLCC-002 — Cross-Language Concept Co-Creation](CLCC-002-Cross-Language-Concept-Co-Creation.md)
 - [EX-001 — Four Brain Unit Society Story](../examples/EX-001-Four-Brain-Unit-Society-Story.md)
 - [Claims and Testable Hypotheses](../research/CLAIMS-AND-TESTABLE-HYPOTHESES.md)
-
-Links to planned companion assets are prospective until repository integration and release checking are complete.

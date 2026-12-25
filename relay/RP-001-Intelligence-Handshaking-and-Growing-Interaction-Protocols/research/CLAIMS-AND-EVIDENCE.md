@@ -31,8 +31,6 @@ The present release is a research design, not an implemented interoperability st
 
 Evidence levels apply to a particular claim, configuration and scope, not automatically to an entire repository. An EV2 conformance result cannot promote a comparative economic claim to EV3. Evidence from a synthetic task cannot establish real-world statistical validity. EV1 denotes the existence of a candidate formulation, not successful implementation.
 
-The release ceiling is EV1. The levels assigned below are provisional classifications of the planned research assets and must be reconciled against the final repository during release review.
-
 ## 3. Claim registry
 
 | ID | Candidate research claim | Status | Primary test |
@@ -195,7 +193,7 @@ The total-cost ledger should include preparation, discovery, mapping, negotiatio
 
 ## 15. Research interfaces and closing principle
 
-The companion [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md) should operationalize H1–H7. [BASELINES-AND-RELATED-WORK](BASELINES-AND-RELATED-WORK.md) should document strong comparators and verified literature. [MVP-VALIDATION-ROADMAP](MVP-VALIDATION-ROADMAP.md) should define execution gates. [OPEN-RESIDUALS-AND-RELAY](OPEN-RESIDUALS-AND-RELAY.md) should preserve unresolved questions and counterexamples. These companion links are planned repository-relative references and require release verification.
+The companion [TESTABLE-HYPOTHESES](TESTABLE-HYPOTHESES.md) should operationalize H1–H7. [BASELINES-AND-RELATED-WORK](BASELINES-AND-RELATED-WORK.md) should document strong comparators and verified literature. [MVP-VALIDATION-ROADMAP](MVP-VALIDATION-ROADMAP.md) should define execution gates. [OPEN-RESIDUALS-AND-RELAY](OPEN-RESIDUALS-AND-RELAY.md) should preserve unresolved questions and counterexamples. 
 
 The primary research home of these claims is IHGIP. BUSI provides the broader society-level hypothesis; SISL, DSMEI, MET, FIU, NCII and EFI provide candidate structural mechanisms and research interfaces. Cross-repository conceptual alignment is not independent empirical corroboration.
 
