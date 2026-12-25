@@ -1,5 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this research, please cite it using the metadata below."
+message: >-
+  If you use this research, please cite the versioned release using the
+  metadata below. Please also acknowledge GPT-Obot (ChatGPT, OpenAI)
+  as an AI research collaborator.
 title: "Brain Unit Society Intelligence (BUSI): From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations"
 type: software
 authors:
@@ -7,40 +10,65 @@ authors:
     given-names: Sizhe
 version: "0.1.0"
 repository-code: "https://github.com/sizhet/Brain-Unit-Society-Intelligence"
+url: "https://github.com/sizhet/Brain-Unit-Society-Intelligence"
+license: Apache-2.0
 abstract: >-
-  Brain Unit Society Intelligence (BUSI) proposes a structural intelligence
-  research framework in which independently growing intelligence units may
-  develop qualified relationships, interaction protocols, cooperation methods,
-  and organizational intelligence. Building on Dual-System Mountain-Echo
-  Intelligence (DSMEI), the framework investigates progressive digital
+  Brain Unit Society Intelligence (BUSI) proposes a Structural Intelligence
+  research framework in which independently growing Brain Units may develop
+  qualified relationships, interaction protocols, cooperation methods, collective
+  learning, and organizational intelligence. Building on Dual-System
+  Mountain-Echo Intelligence (DSMEI), BUSI investigates progressive digital
   handshaking, caller-side perspective mapping, growing partner intelligence,
   multi-perspective collective power localization, structural cooperation
-  contracts, executable cooperation, and collective intelligence production
-  and inheritance. It distinguishes individual, partner, cooperation, and
-  organization intelligence, and explores individual, interaction, and
-  organization intelligence scaling as mutually reinforcing research axes.
-  The initial research snapshot includes candidate architectures, engineering
-  specifications, experimental designs, falsifiable hypotheses, comparative
-  baselines, and an evidence-gated MVP validation roadmap. It also establishes
-  a distributed research organization with open Relay Pieces, including
-  Intelligence Handshaking and Growing Interaction Protocols (IHGIP).
-  The proposed comparative advantages remain subject to empirical validation;
-  the current evidence status is EV0–EV1.
+  contracts, executable cooperation, and evidence-gated intelligence production
+  and conditional inheritance. The framework distinguishes individual, partner,
+  cooperation, and organization intelligence and explores individual,
+  interaction, and organization intelligence scaling as mutually reinforcing
+  research directions. The v0.1.0 repository is a specification-first research
+  and design collection comprising twelve core papers, four engineering
+  specifications, illustrative examples, testable hypotheses, comparative
+  baselines, an MVP validation roadmap, and three included research relays:
+  RP-001, Intelligence Handshaking and Growing Interaction Protocols (IHGIP);
+  RP-002, Bidirectional Mountain-Echo and Growing Mutual Intelligence (BME-GMI);
+  and RP-003, Cross-Language Concept Co-Creation and Growing Bilingual Lexicon
+  (CLCC-GBL). RP-004 through RP-010 remain planned research directions.
+  BUSI follows the principle of Focused Core, Distributed Research, Open Relay,
+  and Collective Learning. Its current evidence status is EV0–EV1: conceptual
+  proposals, candidate specifications, analytical designs, and illustrative
+  scenarios. No completed comparative experiments, validated comparative
+  advantage, or production-ready implementation are claimed.
+  Research lead and accountable author: Sizhe Tan.
+  AI research collaborator: GPT-Obot (ChatGPT, OpenAI), contributing to
+  research dialogue, conceptual synthesis, architecture and specification
+  drafting, hypothesis and baseline design, research illustrations, and
+  pre-release review. The human author reviews and remains accountable for
+  the research and its publication.
 keywords:
   - Brain Unit Society Intelligence
   - Structural Intelligence
   - Multi-Agent Systems
   - Growing Partner Intelligence
   - Digital Handshaking
-  - Perspective Mapping
+  - Caller-Side Perspective Mapping
   - Collective Power Localization
   - Structural Cooperation Contracts
-  - Interaction Protocol Learning
-  - Method Learning
-  - Collective Learning
+  - Growing Interaction Protocol Intelligence
+  - Bidirectional Mountain-Echo
+  - Growing Mutual Intelligence
+  - Cross-Language Concept Co-Creation
+  - Growing Bilingual Lexicon
+  - Semantic Agreement
+  - Story-and-Rules Paradigm
+  - Cooperation Intelligence
   - Organization Intelligence
-  - Intelligence Inheritance
+  - Collective Learning
+  - Collective Intelligence Production
+  - Method Learning
+  - Conditional Intelligence Inheritance
   - Minimal Threshold Evolution
-  - Mountain-Echo Intelligence
-# Add date-released and doi after the actual release and DOI assignment.
-# Confirm author metadata, repository URL, and license before publication.
+# The software type preserves the existing repository citation convention.
+# The research release is a design collection, not a production software claim.
+# Insert date-released only after the actual v0.1.0 release date is confirmed.
+# Insert doi only after the version-specific DOI has been assigned and verified.
+# The AI collaborator is explicitly credited without implying natural-person
+# identity, an institutional affiliation, an ORCID, or accountable authorship.

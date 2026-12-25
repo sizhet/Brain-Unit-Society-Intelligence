@@ -5,25 +5,34 @@
       "name": "Tan, Sizhe"
     }
   ],
-  "description": "<p>Brain Unit Society Intelligence (BUSI) investigates how independently growing intelligence units may form societies capable of qualified interaction, cooperation, collective learning, and controlled organizational evolution. Building on Dual-System Mountain-Echo Intelligence (DSMEI), BUSI proposes three mutually reinforcing scaling directions: individual intelligence, interaction intelligence, and organization intelligence.</p><p>The proposed framework includes progressive digital handshaking, caller-side perspective mapping, growing partner intelligence, multi-perspective collective power localization, structural cooperation contracts, and growing interaction and cooperation methods. It distinguishes agreement, commitment, contract formation, method qualification, execution, and independent verification. Collective learning is treated as the production, qualification, retention, and conditional inheritance of intelligence assets, rather than merely the cooperative use of existing capabilities.</p><p>The initial research release is designed around twelve core papers, four engineering specifications, three laboratory examples, ten testable hypotheses, eight comparative baseline families, and an evidence-gated MVP roadmap. It includes the specialized research relay Intelligence Handshaking and Growing Interaction Protocols (IHGIP), with seven additional relay directions reserved for future research. The proposed experiments examine whether society-level capabilities can improve while individual base intelligence remains fixed, accounting for preparation, execution, learning, maintenance, and recovery costs.</p><p>BUSI follows a focused core, distributed research, open relay, and collective learning approach. The current evidence status is EV0–EV1: conceptual proposals and engineering designs. Comparative advantages, autonomous protocol evolution, and sustained organizational growth remain hypotheses requiring controlled empirical validation. Governance intelligence may grow, but authority must not expand without explicit authorization.</p>",
+  "description": "<p><strong>Brain Unit Society Intelligence (BUSI)</strong> proposes a Structural Intelligence research framework in which independently growing Brain Units may develop qualified relationships, interaction protocols, cooperation methods, collective learning, and organizational intelligence. Building on Dual-System Mountain-Echo Intelligence (DSMEI), BUSI studies progressive digital handshaking, caller-side perspective mapping, growing partner intelligence, multi-perspective collective power localization, structural cooperation contracts, executable cooperation, and intelligence production and conditional inheritance.</p><p>The framework distinguishes individual, partner, cooperation, and organization intelligence and investigates individual, interaction, and organization intelligence scaling as mutually reinforcing research directions. Agreement, commitment, contract formation, method qualification, scoped authorization, execution, and verification remain distinct. Governance constrains the evolution of methods, relationships, and organizations; learning does not itself expand authority.</p><p><strong>v0.1.0 research release:</strong> A specification-first research and design collection comprising twelve core papers, four engineering specifications, illustrative laboratory examples, testable hypotheses, comparative baselines, and an evidence-gated MVP validation roadmap. The release includes three research relays:</p><ul><li><strong>RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP):</strong> stable public semantics, progressive discovery, qualified shared extensions, and independently learnable local interaction methods.</li><li><strong>RP-002 — Bidirectional Mountain-Echo and Growing Mutual Intelligence (BME-GMI):</strong> a research connection to the distinct DSMEI research home, emphasizing reciprocal discovery and growing relational intelligence.</li><li><strong>RP-003 — Cross-Language Concept Co-Creation and Growing Bilingual Lexicon (CLCC-GBL):</strong> an illustrative four-Brain-Unit society exploring story-and-rules-based autonomous cooperation, semantic agreement, optional professional service contributions, and collective intelligence production. Candidate research archiving and DOI registration are separate, authorization-bound activities.</li></ul><p>RP-004 through RP-010 remain planned research directions. BUSI follows the principle <em>Focused Core, Distributed Research, Open Relay, and Collective Learning</em>, with one primary research home and multiple qualified research links.</p><p><strong>Evidence status: EV0–EV1.</strong> This release contains conceptual proposals, candidate specifications, analytical designs, and illustrative scenarios. No completed comparative experiments, validated comparative advantage, or production-ready implementation are claimed. The research investigates whether society-level intelligence, language mediation, and learned cooperation methods can improve while base intelligence remains fixed, subject to independent qualification, matched baselines, and full accounting of computation, coordination, maintenance, and recovery costs.</p><p><strong>Research lead and accountable author:</strong> Sizhe Tan.</p><p><strong>AI research collaborator:</strong> GPT-Obot (ChatGPT, OpenAI), contributing to research dialogue, conceptual synthesis, architecture and specification drafting, hypothesis and baseline design, research illustrations, and pre-release review. The human author reviews and remains accountable for the research and its publication.</p><p>Research repository: <a href=\"https://github.com/sizhet/Brain-Unit-Society-Intelligence\">Brain-Unit-Society-Intelligence</a>.</p>",
   "upload_type": "software",
   "version": "0.1.0",
   "language": "eng",
+  "access_right": "open",
+  "license": "Apache-2.0",
   "keywords": [
     "Brain Unit Society Intelligence",
     "Structural Intelligence",
     "Multi-Agent Systems",
+    "Growing Partner Intelligence",
     "Digital Handshaking",
-    "Partner Intelligence",
-    "Perspective Mapping",
+    "Caller-Side Perspective Mapping",
     "Collective Power Localization",
     "Structural Cooperation Contracts",
-    "Interaction Protocol Learning",
-    "Cooperation Method Learning",
-    "Collective Learning",
-    "Intelligence Inheritance",
+    "Growing Interaction Protocol Intelligence",
+    "Bidirectional Mountain-Echo",
+    "Growing Mutual Intelligence",
+    "Cross-Language Concept Co-Creation",
+    "Growing Bilingual Lexicon",
+    "Semantic Agreement",
+    "Story-and-Rules Paradigm",
+    "Cooperation Intelligence",
     "Organization Intelligence",
-    "Intelligence Governance",
-    "Method Learning"
+    "Collective Learning",
+    "Collective Intelligence Production",
+    "Method Learning",
+    "Conditional Intelligence Inheritance",
+    "Minimal Threshold Evolution"
   ]
 }
