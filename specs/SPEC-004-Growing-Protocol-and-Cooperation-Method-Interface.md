@@ -242,7 +242,7 @@ All tests are proposed and have not been executed. A first implementation may us
 
 ## 19. Research responsibility and open residuals
 
-BUSI owns the common interface and the separation of intelligence responsibilities. RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) owns detailed protocol qualification, message compatibility and extension engineering. RP-004 owns specialized cooperation method generation and contract-to-method adaptation. RP-007 owns collective learning and inheritance experiments. These latter relay directions are planned research, not completed implementations.
+BUSI owns the common interface and the separation of intelligence responsibilities. RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) owns detailed protocol qualification, message compatibility and extension engineering. RP-006 owns specialized cooperation method generation and contract-to-method adaptation. RP-009 owns collective learning and inheritance experiments. These latter relay directions are planned research, not completed implementations.
 
 Open questions include automatic residual localization, compositional qualification, uncertainty-aware method selection, multi-party extension governance, cross-partner transfer, long-horizon maintenance economics and safe retirement of obsolete methods. H07 and H08 address protocol and cooperation method learning; H09 addresses retained collective intelligence production. Their empirical validity remains open.
 

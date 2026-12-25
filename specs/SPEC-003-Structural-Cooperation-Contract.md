@@ -249,7 +249,7 @@ These are proposed tests, not executed test results. Implementations should addi
 
 ## 17. Research boundaries and relay responsibilities
 
-This specification establishes the BUSI-level contract interface. RP-001 — Intelligence Handshaking and Growing Interaction Protocols is the primary research home for detailed negotiation message schemas, protocol state transitions and contract adapters. RP-004 is the proposed specialized home for multilateral negotiation, residual-driven contract generation and cooperation method learning. RP-006 addresses governance and authority evolution.
+This specification establishes the BUSI-level contract interface. RP-001 — Intelligence Handshaking and Growing Interaction Protocols is the primary research home for detailed negotiation message schemas, protocol state transitions and contract adapters. RP-006 is the proposed specialized home for multilateral negotiation, residual-driven contract generation and cooperation method learning. RP-008 addresses governance and authority evolution.
 
 Open questions include minimal contract expressiveness, automated conflict resolution, economical verification, multi-party commitment semantics, recursive contracts, privacy-preserving evidence and the transferability of learned cooperation templates. No claim of completeness, novelty over existing contract protocols or production readiness is made without comparative research and validation.
 

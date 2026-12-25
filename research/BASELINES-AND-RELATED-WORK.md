@@ -169,7 +169,7 @@ The example contains no experimental result. Use the evidence levels and falsifi
 
 BUSI's candidate distinctive emphasis is the joint organization of directional partner intelligence, progressive cooperation localization, structural contracts, executable cooperation methods, protocol method learning and qualified organizational evolution. Each component has precedents; novelty of their combination and its utility require further literature review and experiments.
 
-The immediate research priorities are a standards-compatible deterministic adapter, a strong cached-profile baseline, a history-aware negotiation baseline and an obligation-coverage comparison. Later work should examine policy-learning hybrids, multi-party commitments, long-term organizational adaptation and cross-domain transfer. RP-001 owns specialized interaction-protocol engineering; RP-002–008 retain their respective research responsibilities as described in the parent research map.
+The immediate research priorities are a standards-compatible deterministic adapter, a strong cached-profile baseline, a history-aware negotiation baseline and an obligation-coverage comparison. Later work should examine policy-learning hybrids, multi-party commitments, long-term organizational adaptation and cross-domain transfer. RP-001 owns specialized interaction-protocol engineering; RP-002 (BME-GMI) links reciprocal calling and relational learning to DSMEI, RP-003 (CLCC-GBL) provides an illustrative story-and-rules comparison setting, and future RP-004–010 retain their respective research responsibilities as described in the parent research map.
 
 ## 16. Selected references and verification status
 

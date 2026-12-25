@@ -2,7 +2,8 @@
 
 ## From Greeting and Mutual Understanding to Negotiation, Structural Contracts, and Growing Cooperation Intelligence
 
-**Author:** Sizhe Tan  
+**Human author and research lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)  
 **Research date:** December 19, 2026  
 **Version:** v0.1.0  
 **Research organization:** BUSI / RP-001 — L2 Research Relay Piece  
@@ -170,7 +171,7 @@ The eight logical layers are not a mandatory call sequence or physical topology.
 
 ## 11. Complete research asset index
 
-The release contains 36 assets: this README, one abstract, eight papers, six specifications, four examples, five research documents, two discussions and nine figures. The following is the intended repository manifest, not a claim that every local link has passed release verification.
+The included RP-001 research package contains 36 assets: this README, one abstract, eight papers, six specifications, four examples, five research documents, two discussions and nine figures. The following is the intended repository manifest, not a claim that every local link has passed release verification.
 
 - [README](README.md)
 - [Abstract](ABSTRACT.md)
@@ -239,13 +240,15 @@ The release contains 36 assets: this README, one abstract, eight papers, six spe
 | M5 | Protocol method learning | Candidate generation, qualification, deployment and retention |
 | M6 | Compatibility, replication and transfer | Independent replication and cross-context applicability |
 
+The local [MVP Validation Roadmap](research/MVP-VALIDATION-ROADMAP.md) uses IHGIP-GATE-0 through IHGIP-GATE-6 for the associated engineering exit gates, independently of the parent BUSI G0–G6 growth coordinates.
+
 EX-001 begins with two deterministic numerical services. EX-002 investigates negotiation and contract formation. EX-003 introduces a market research coordinator, pattern matching specialist and independent validator. Its exact-window matching fixture is a test double, not the complete MCPMA-2027 algorithm or evidence of market predictability. EX-004 proposes repeated cooperation with fixed individual base intelligence and controlled perturbations.
 
 Start with finite obligation graphs, bounded resources, explicit permissions and independently checkable outputs. Preserve failure records as well as successful outcomes. Only extend scope after relevant functional qualification. Comparative qualification is separate: a working mechanism may still cost more than a simpler alternative.
 
 ## 13. Claims, hypotheses and comparative economics
 
-The claims registry C01–C10 records candidate contributions and evidence requirements. The seven local hypotheses are:
+The claims registry C01–C10 records candidate contributions and evidence requirements. The seven local hypotheses are scoped to IHGIP (IHGIP:H1–H7); they are not the parent BUSI:H01–H10 or CLCC-GBL:H01–H08:
 
 | ID | Hypothesis | Principal comparison |
 |---|---|---|
@@ -286,7 +289,7 @@ IHGIP is a specialized research home within BUSI. Its interfaces include DSMEI f
 
 The open residual registry OR-001–OR-008 covers primitive adequacy, profile truth and trust, concurrent negotiation, contract generation and revision, contract-to-execution transformation, protocol learning and transfer, governance and adversarial interaction, and autonomous protocol emergence.
 
-Future BUSI Relay Pieces may investigate partner intelligence, collective power localization, negotiation and cooperation methods, organization intelligence, governance, collective learning and intelligence society laboratories. These are prospective research interfaces, not completed deliverables.
+The initial BUSI release includes three L2 Relay Pieces. Alongside RP-001 (IHGIP), [RP-002 — BME-GMI](../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md) is a lightweight cross-DOI research bridge to DSMEI and [RP-003 — CLCC-GBL](../RP-003-Cross-Language-Concept-Co-Creation-and-Growing-Bilingual-Lexicon/README.md) is an illustrative end-to-end application of autonomous concept and service BUs. The seven future directions RP-004–010 investigate partner intelligence, collective power localization, negotiation and cooperation methods, organization intelligence, governance, collective learning and inheritance, and intelligence society laboratories, respectively. These future directions are prospective research interfaces, not completed deliverables. See the parent [Relay index](../README.md) for the canonical allocation.
 
 The organizational principle is **One Primary Research Home, Multiple Qualified Research Links**. IHGIP remains an L2 Relay Piece within the parent research seed DOI. Independent L3 publication may be considered after scope and research organization qualification. Such promotion does not imply empirical validation. Citation and licensing follow the parent repository; no separate DOI or license is asserted here.
 

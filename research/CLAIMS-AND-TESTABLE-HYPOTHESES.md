@@ -59,7 +59,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** The predicted advantage is unsupported if qualified composition fails to improve coverage or quality at matched cost in the declared heterogeneous regime, or if coordination overhead removes the benefit. Homogeneous one-off tasks are an expected boundary case, not evidence of universal inferiority.
 
-**Research home.** BUSI-001, BUSI-006; RP-003 and RP-008.
+**Research home.** BUSI-001, BUSI-006; RP-005 and RP-010.
 
 ## 5. H02 — Progressive Interaction Economy
 
@@ -87,7 +87,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** A transfer of work from responder to caller is not itself a collective efficiency gain. The total-cost claim fails in regimes where the caller-side approach is consistently more expensive at matched quality. Shared or responder-side adapters may be preferable for high-fan-out common translations.
 
-**Research home.** BUSI-004; SPEC-002; RP-001 and RP-002.
+**Research home.** BUSI-004; SPEC-002; RP-001 and RP-004.
 
 ## 7. H04 — Growing Partner Intelligence
 
@@ -101,7 +101,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** The hypothesis is unsupported if persistent partner intelligence does not outperform a strong cache at matched quality and total cost, or if stale knowledge causes unacceptable failures. Familiarity must not be treated as authorization or proof of trustworthiness.
 
-**Research home.** BUSI-005; SPEC-002; RP-002.
+**Research home.** BUSI-005; SPEC-002; RP-004.
 
 ## 8. H05 — Multi-Perspective Collective Power Localization
 
@@ -115,7 +115,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** The claimed benefit is unsupported if sequential localization systematically excludes valuable feasible combinations or cannot improve the quality-cost frontier over strong alternatives. The best perspective order may be task dependent.
 
-**Research home.** BUSI-006; RP-003.
+**Research home.** BUSI-006; RP-005.
 
 ## 9. H06 — Structural Contract Qualification
 
@@ -129,7 +129,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** The predicted benefit fails if contract qualification cannot reduce ambiguity or deviation at acceptable cost. Any unauthorized activation is a conformance failure, even if task quality improves. Technical contracts do not automatically create legal obligations.
 
-**Research home.** BUSI-007; SPEC-003; RP-004.
+**Research home.** BUSI-007; SPEC-003; RP-006.
 
 ## 10. H07 — Growing Interaction Protocol Intelligence
 
@@ -157,7 +157,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** The claim is unsupported if adaptive methods cannot outperform template reuse in the declared regime or if they introduce uncovered obligations or unacceptable regressions. Successful contract formation is not evidence of successful method execution.
 
-**Research home.** BUSI-008; SPEC-003, SPEC-004; RP-004.
+**Research home.** BUSI-008; SPEC-003, SPEC-004; RP-006.
 
 ## 12. H09 — Collective Intelligence Production and Inheritance
 
@@ -171,7 +171,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** The hypothesis is unsupported if retained increments fail to improve held-out performance at matched resources or produce unacceptable negative transfer. Memorizing test answers is not collective learning evidence.
 
-**Research home.** BUSI-010; RP-007.
+**Research home.** BUSI-010; RP-009.
 
 ## 13. H10 — Growing Organization Intelligence
 
@@ -185,7 +185,7 @@ These labels are an administrative convention, not a universal evidence hierarch
 
 **Falsification.** The claim fails in the declared regime if adaptive organization does not improve recovery or performance at matched cost, or if improvements depend on unauthorized authority expansion. An organization that optimizes a proxy while degrading actual task outcomes is not a successful result.
 
-**Research home.** BUSI-011, BUSI-012; RP-005, RP-006 and RP-008.
+**Research home.** BUSI-011, BUSI-012; RP-007, RP-008 and RP-010.
 
 ## 14. Integrated experimental matrix
 
@@ -247,7 +247,9 @@ Retain raw logs, configuration hashes, random seeds, versioned methods, qualific
 
 ## 18. Research responsibility and open boundaries
 
-The parent BUSI register owns H01–H10. RP-001 specializes interaction protocol experiments; RP-002 partner learning; RP-003 collective power localization; RP-004 contracts and cooperation methods; RP-005 organization learning; RP-006 governance; RP-007 collective inheritance; RP-008 integrated laboratory design. Only RP-001 is included as a specialized relay in the initial release; the others remain future research directions.
+The parent BUSI register owns H01–H10. RP-001 specializes interaction protocol experiments; RP-004 partner learning; RP-005 collective power localization; RP-006 contracts and cooperation methods; RP-007 organization learning; RP-008 governance; RP-009 collective inheritance; RP-010 integrated laboratory design. The initial release includes RP-001, RP-002 (Bidirectional Mountain-Echo and Growing Mutual Intelligence, BME-GMI) and RP-003 (Cross-Language Concept Co-Creation and Growing Bilingual Lexicon, CLCC-GBL). RP-004–010 remain future research directions.
+
+BME-GMI provides complementary research hypotheses for BUSI:H03, BUSI:H04 and BUSI:H09; CLCC-GBL provides an illustrative four-unit society and candidate test designs relevant to BUSI:H03, BUSI:H04, BUSI:H06 and BUSI:H09. These are research links, not changes to primary responsibility or positive test results. Parent identifiers H01–H10 are scoped to BUSI; IHGIP:H1–H7, BME-GMI:BME-H01–H05 and CLCC-GBL:H01–H08 identify separate local hypothesis registers. They are not interchangeable.
 
 Related files: [Guiding Principles](GUIDING-PRINCIPLES.md), [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md), [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md), and [Reference Architecture](../papers/BUSI-012-BUSI-Reference-Architecture-and-Research-Outlook.md). Relative references are intended for the assembled repository and require release-time verification.
 

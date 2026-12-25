@@ -36,24 +36,26 @@ All entries below are open research proposals. Priorities indicate suggested seq
 |---|---|---|---|---|
 | OR-001 | Interaction primitive adequacy | RP-001 | P0 | H02, H07 |
 | OR-002 | Progressive disclosure and profile credibility | RP-001 | P0 | H02, H04 |
-| OR-003 | Directional perspective mapping | RP-002 | P0 | H03, H04 |
-| OR-004 | Partner intelligence validity and inheritance | RP-002 | P1 | H04, H09 |
-| OR-005 | Multi-perspective localization and ordering | RP-003 | P1 | H05 |
-| OR-006 | Complementarity and collective power composition | RP-003 | P1 | H01, H05 |
-| OR-007 | Multi-party negotiation and commitment | RP-004 | P1 | H06 |
-| OR-008 | Contract-to-method transformation | RP-004 | P0 | H06, H08 |
+| OR-003 | Directional perspective mapping | RP-004 | P0 | H03, H04 |
+| OR-004 | Partner intelligence validity and inheritance | RP-004 | P1 | H04, H09 |
+| OR-005 | Multi-perspective localization and ordering | RP-005 | P1 | H05 |
+| OR-006 | Complementarity and collective power composition | RP-005 | P1 | H01, H05 |
+| OR-007 | Multi-party negotiation and commitment | RP-006 | P1 | H06 |
+| OR-008 | Contract-to-method transformation | RP-006 | P0 | H06, H08 |
 | OR-009 | Protocol learning and compatibility | RP-001 | P1 | H07 |
-| OR-010 | Cooperation method qualification and transfer | RP-004 | P1 | H08 |
-| OR-011 | Dynamic roles and recursive organization | RP-005 | P1 | H10 |
-| OR-012 | Organizational interference and recovery | RP-005 | P1 | H10 |
-| OR-013 | Authority, accountability and governance | RP-006 | P0 | H06, H10 |
-| OR-014 | Adversarial interaction and false consensus | RP-006 | P0 | H04, H07, H10 |
-| OR-015 | Collective intelligence increments and attribution | RP-007 | P1 | H09 |
-| OR-016 | Intergenerational inheritance and forgetting | RP-007 | P2 | H09 |
-| OR-017 | Comparative economics and experimental isolation | RP-008 | P0 | H01–H10 |
+| OR-010 | Cooperation method qualification and transfer | RP-006 | P1 | H08 |
+| OR-011 | Dynamic roles and recursive organization | RP-007 | P1 | H10 |
+| OR-012 | Organizational interference and recovery | RP-007 | P1 | H10 |
+| OR-013 | Authority, accountability and governance | RP-008 | P0 | H06, H10 |
+| OR-014 | Adversarial interaction and false consensus | RP-008 | P0 | H04, H07, H10 |
+| OR-015 | Collective intelligence increments and attribution | RP-009 | P1 | H09 |
+| OR-016 | Intergenerational inheritance and forgetting | RP-009 | P2 | H09 |
+| OR-017 | Comparative economics and experimental isolation | RP-010 | P0 | H01–H10 |
 | OR-018 | Open-ended evolution and emergent protocols | RP-001 | P2 | H07, H10 |
-| OR-019 | Cross-domain transfer and scaling boundaries | RP-008 | P2 | H01, H05, H09, H10 |
+| OR-019 | Cross-domain transfer and scaling boundaries | RP-010 | P2 | H01, H05, H09, H10 |
 | OR-020 | Research organization as collective learning | BUSI core | P2 | H09, H10 |
+
+The included RP-002 contributes a qualified research link to OR-003 and OR-004 (and the reciprocal-learning aspects of OR-015 and OR-018); RP-003 provides an illustrative application and test-design link to OR-003, OR-004, OR-007, OR-015 and OR-019. These links do not change the primary homes in the table or establish empirical qualification. Priorities P0–P2 in this residual registry are local research priorities, not the protocol disclosure profiles P0–P5. The parent OR-001–020 identifiers are distinct from each relay's local residual registry.
 
 ## 4. Interaction and relationship residuals
 
@@ -150,13 +152,15 @@ The BUSI repository itself uses distributed research homes, shared interfaces an
 | Relay | Research responsibility | Initial release status |
 |---|---|---|
 | RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) | Interaction primitives, disclosure, protocol lifecycle and learning | Included in v0.1.0 scope |
-| RP-002 — Partner Intelligence Learning | Directional partner knowledge, mapping and inheritance | Future research |
-| RP-003 — Collective Power Localization | Multi-perspective search, complementarity and composition | Future research |
-| RP-004 — Negotiation, Contracts and Cooperation Method Learning | Negotiation, obligations, contract adapters and methods | Future research |
-| RP-005 — Growing Organization Intelligence | Role organization, recursive composition and adaptation | Future research |
-| RP-006 — Intelligence Society Governance | Authority, accountability, verification and adversarial resilience | Future research |
-| RP-007 — Collective Learning and Inheritance | Intelligence increments, lineage and intergenerational transfer | Future research |
-| RP-008 — Intelligence Society Laboratory | Reproducible experiments, ablations, benchmarks and transfer | Future research |
+| RP-002 — Bidirectional Mountain-Echo and Growing Mutual Intelligence (BME-GMI) | Reciprocal discovery, directional partner knowledge and mutual intelligence; DSMEI owns the underlying calling mechanisms | Included in v0.1.0 scope |
+| RP-003 — Cross-Language Concept Co-Creation and Growing Bilingual Lexicon (CLCC-GBL) | Story-and-rules society, bilingual semantic agreement, autonomous service contributions and candidate intelligence assets | Included in v0.1.0 scope |
+| RP-004 — Partner Intelligence Learning | Directional partner knowledge, mapping and inheritance | Future research |
+| RP-005 — Collective Power Localization | Multi-perspective search, complementarity and composition | Future research |
+| RP-006 — Negotiation, Contracts and Cooperation Method Learning | Negotiation, obligations, contract adapters and methods | Future research |
+| RP-007 — Growing Organization Intelligence | Role organization, recursive composition and adaptation | Future research |
+| RP-008 — Intelligence Society Governance | Authority, accountability, verification and adversarial resilience | Future research |
+| RP-009 — Collective Learning and Inheritance | Intelligence increments, lineage and intergenerational transfer | Future research |
+| RP-010 — Intelligence Society Laboratory | Reproducible experiments, ablations, benchmarks and transfer | Future research |
 
 ## 10. Relay qualification and lifecycle
 
@@ -176,7 +180,7 @@ The following illustrative JSON is not a complete schema or a record of a comple
   "revision": 1,
   "status": "open",
   "priority": "P0",
-  "primary_research_home": "RP-004",
+  "primary_research_home": "RP-006",
   "related_hypotheses": ["H06", "H08"],
   "observation": null,
   "candidate_gap": "Contract obligations may lack executable method coverage",

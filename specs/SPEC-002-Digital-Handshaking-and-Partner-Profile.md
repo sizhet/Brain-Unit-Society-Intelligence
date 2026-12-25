@@ -271,7 +271,7 @@ H02 concerns progressive interaction economy; H03 concerns caller-side mapping e
 
 Open questions include optimal disclosure granularity, mapping equivalence tests, profile truthfulness, cross-partner inheritance, calibration of confidence, privacy-preserving sharing and the economics of dependency maintenance.
 
-The BUSI core owns the public responsibility boundaries. RP-001 IHGIP owns detailed handshaking protocol and interoperability engineering; future RP-002 owns specialized partner intelligence learning and inheritance. Neither requires a second authoritative copy of the core semantics.
+The BUSI core owns the public responsibility boundaries. RP-001 IHGIP owns detailed handshaking protocol and interoperability engineering; future RP-004 owns specialized partner intelligence learning and inheritance. Neither requires a second authoritative copy of the core semantics.
 
 ## 19. Related repository documents
 

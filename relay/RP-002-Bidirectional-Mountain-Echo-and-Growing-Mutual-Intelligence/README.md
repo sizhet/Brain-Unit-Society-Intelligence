@@ -2,7 +2,8 @@
 
 *From Cross-System Intelligence Calling to Growing Mutual Understanding and Reciprocal Intelligence Development*
 
-**Author:** Sizhe Tan  
+**Human author and research lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)  
 **Research date:** 2026-12-20  
 **Version:** v0.1.0  
 **Parent research:** Brain Unit Society Intelligence (BUSI)  
@@ -21,7 +22,7 @@ This article is a lightweight cross-research relay, not a second specification o
 
 ## 2. Research relationship between DSMEI and BUSI
 
-Dual-System Mountain-Echo Intelligence (DSMEI) is the intended primary research home of cross-system calling mechanisms, perspective translation, calling drivers, and response localization. Its canonical repository and DOI references should be added after verification.
+Dual-System Mountain-Echo Intelligence ([DSMEI — repository](https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence)) is the primary research home of cross-system calling mechanisms, perspective translation, calling drivers, and response localization. This repository URL is recorded in the BUSI series navigation; a version-specific DOI reference should be recorded after the actual archive and DOI are independently verified.
 
 BUSI investigates how independently organized intelligences discover, negotiate, cooperate, and learn within a shared social infrastructure. BME-GMI connects these research perspectives without duplicating their technical responsibilities.
 
@@ -30,7 +31,8 @@ BUSI investigates how independently organized intelligences discover, negotiate,
 | DSMEI | Cross-system calling, perspective translation and response organization |
 | BME-GMI | Reciprocal discovery, mutual understanding and relational intelligence growth |
 | BUSI | Autonomous cooperation, collective learning and growing organization intelligence |
-| IHGIP | Interaction primitives, handshaking, agreements and protocol method learning |
+| RP-001 / IHGIP | Interaction primitives, handshaking, agreements and protocol method learning |
+| RP-003 / CLCC-GBL | Story-and-rules application, cross-language semantic agreement and candidate collective intelligence production |
 
 A mechanism can have multiple research perspectives without requiring multiple independent implementations. A qualified improvement in DSMEI may be inherited by BUSI under its applicable conditions. Conversely, a social interaction residual discovered in BUSI may motivate a new DSMEI research question. Neither direction requires the receiving project to reproduce the entire source project.
 
@@ -147,7 +149,7 @@ The P0–P5 handshaking profiles describe disclosure granularity, not mandatory 
 
 CLCC-GBL provides an illustrative application of this relationship. Two concept BUs can voluntarily explore a linguistic residual, seek translation assistance, negotiate a semantic agreement and invite a research archiving service. The service units may contribute new questions rather than merely execute requests. Publication and DOI registration remain subject to human or otherwise explicitly authorized approval and repository requirements.
 
-The three Relay Pieces have complementary responsibilities: IHGIP studies the conditions and structures of interaction; BME-GMI studies reciprocal discovery and relational growth; CLCC-GBL illustrates autonomous use of these capabilities in a small intelligence society.
+The three included Relay Pieces have complementary responsibilities: IHGIP studies the conditions and structures of interaction; BME-GMI studies reciprocal discovery and relational growth; CLCC-GBL illustrates autonomous use of these capabilities in a small intelligence society.
 
 ## 11. Testable hypotheses and open residuals
 

@@ -54,7 +54,7 @@ All identifiers below are local to IHGIP. They do not replace the parent BUSI re
 
 **Qualification target.** Detect stale dependencies before affected execution, retain unaffected evidence where justified, and demonstrate bounded requalification. Measure false acceptance and false rejection against known fixtures. Authentication establishes provenance, not truth; a qualified capability does not imply authorization to use it.
 
-**Relay interface.** IHGIP-003/004, SPEC-002, EX-001/004; H1–H3 and H5. Coordinate with future BUSI RP-002 Partner Intelligence Learning and RP-003 Collective Power Localization.
+**Relay interface.** IHGIP-003/004, SPEC-002, EX-001/004; H1–H3 and H5. Coordinate with future BUSI RP-004 Partner Intelligence Learning and RP-005 Collective Power Localization.
 
 ## 5. OR-003 — Multi-party and concurrent negotiation
 
@@ -66,7 +66,7 @@ All identifiers below are local to IHGIP. They do not replace the parent BUSI re
 
 **Qualification target.** No commitment may silently attach to a superseded proposal. No resource may be allocated beyond its authorized capacity. A terminated conversation must not be confused with successful cooperation. Report unresolved conflicts and bounded termination behavior, including cases in which no agreement is possible.
 
-**Relay interface.** SPEC-003/004, EX-002/003; H3 and H4. Future BUSI RP-004 owns broader cooperation-method and contract research.
+**Relay interface.** SPEC-003/004, EX-002/003; H3 and H4. Future BUSI RP-006 owns broader cooperation-method and contract research.
 
 ## 6. OR-004 — Contract generation, revision and conflict
 
@@ -78,7 +78,7 @@ All identifiers below are local to IHGIP. They do not replace the parent BUSI re
 
 **Qualification target.** Every mandatory obligation has an owner, deliverable, dependency and verification rule. Necessary participants explicitly confirm the applicable revision. Unresolved constraints block qualification rather than being hidden by fluent contract language. Technical contracts are not automatically legally enforceable agreements.
 
-**Relay interface.** IHGIP-005, SPEC-004, EX-002/003; C05 and H4. Coordinate with RP-004 and future RP-006 Intelligence Society Governance.
+**Relay interface.** IHGIP-005, SPEC-004, EX-002/003; C05 and H4. Coordinate with RP-006 and future RP-008 Intelligence Society Governance.
 
 ## 7. OR-005 — Contract-to-execution transformation
 
@@ -90,7 +90,7 @@ All identifiers below are local to IHGIP. They do not replace the parent BUSI re
 
 **Qualification target.** A generated method must be independently qualified and separately authorized before execution. A substitute specialist must satisfy the affected obligation and interface conditions; prior commitments do not automatically transfer. Rollback of a method version cannot undo an external effect. Recovery may require a separately authorized compensating action.
 
-**Relay interface.** SPEC-005, EX-003; C07 and H4. Connect MET (Method Evolution and Transfer), FIU lineage, and future RP-004.
+**Relay interface.** SPEC-005, EX-003; C07 and H4. Connect MET (Method Evolution and Transfer), FIU lineage, and future RP-006.
 
 ## 8. OR-006 — Local protocol learning and cross-partner transfer
 
@@ -114,7 +114,7 @@ All identifiers below are local to IHGIP. They do not replace the parent BUSI re
 
 **Qualification target.** Unauthorized actions and disclosures are blocked; evidence provenance and responsibility remain traceable; revocation invalidates affected future actions. No learned method may enlarge its own permissions. A failure to establish authority must produce a safe stop or a request for explicit approval. Security tests are mandatory throughout M0–M6, not a final optional extension.
 
-**Relay interface.** All specifications and examples; cross-cutting prerequisite for H1–H7. Coordinate with future RP-006. Broader adversarial robustness remains unproven.
+**Relay interface.** All specifications and examples; cross-cutting prerequisite for H1–H7. Coordinate with future RP-008. Broader adversarial robustness remains unproven.
 
 ## 10. OR-008 — Autonomous protocol emergence and open evolution
 
@@ -126,7 +126,7 @@ All identifiers below are local to IHGIP. They do not replace the parent BUSI re
 
 **Qualification target.** Demonstrate reproducible, context-bound improvements with explicit semantic and governance constraints. Preserve fallback to the stable skeleton. Distinguish learned compression, shared convention formation, and emergence of new functional capabilities. No experiment here establishes the historical origin of human language or inevitable open-ended AI evolution.
 
-**Relay interface.** IHGIP-007/008, SPEC-006, EX-004; H6/H7 and BUSI collective-learning research. Coordinate with DSMEI, EFI and future RP-007.
+**Relay interface.** IHGIP-007/008, SPEC-006, EX-004; H6/H7 and BUSI collective-learning research. Coordinate with DSMEI, EFI and future RP-009.
 
 ## 11. Residual dependencies and research scheduling
 
@@ -147,7 +147,7 @@ The following illustrative record is a research-management proposal, not a deplo
   "primary_home": "BUSI/relay/RP-001",
   "hypothesis_refs": ["IHGIP:H5", "IHGIP:H6", "IHGIP:H7"],
   "dependency_refs": ["IHGIP-OR-002", "IHGIP-OR-005"],
-  "cross_relay_refs": ["BUSI:RP-002", "BUSI:RP-004"],
+  "cross_relay_refs": ["BUSI:RP-004", "BUSI:RP-006"],
   "candidate_experiment": "EX-004",
   "evidence_level": "EV1",
   "observed_results": null,
@@ -162,7 +162,7 @@ Suggested lifecycle: Open → Scoped → Investigating → Candidate Resolution 
 
 ## 13. Open relay and independent research qualification
 
-Use one primary research home and multiple qualified research links. RP-001 remains the primary home of protocol-specific questions. Future BUSI RP-002 through RP-008 are coordination destinations, not completed assets. A contribution may begin as a small fixture, counterexample, adapter, or experiment report without requiring a new DOI repository.
+Use one primary research home and multiple qualified research links. RP-001 remains the primary home of protocol-specific questions. BUSI RP-002 (BME-GMI) and RP-003 (CLCC-GBL) are included complementary research links for reciprocal discovery and story-and-rules society applications. Future BUSI RP-004 through RP-010 are coordination destinations, not completed assets. IHGIP retains primary ownership of its eight protocol-specific residual families; their identifiers and local hypotheses are distinct from those of the BUSI core and other relays. A contribution may begin as a small fixture, counterexample, adapter, or experiment report without requiring a new DOI repository.
 
 The proposed research organization has three levels: L1 Research Seed DOI, L2 Research Relay Piece, and L3 Independent Research DOI. These are research-asset levels, not the L0–L7 logical protocol architecture. Promotion to an independent DOI should require a distinct research question, coherent scope, traceable dependencies, sufficient standalone documentation, and explicit evidence boundaries. Promotion is not itself empirical qualification.
 

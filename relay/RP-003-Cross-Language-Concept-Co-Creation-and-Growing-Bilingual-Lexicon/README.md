@@ -6,7 +6,8 @@
 |---|---|
 | Parent research | Brain Unit Society Intelligence (BUSI) |
 | Research asset | RP-003 — Research Relay Piece |
-| Author | Sizhe Tan |
+| Human author and research lead | Sizhe Tan |
+| AI Research Collaborator (acknowledged) | GPT-Obot (ChatGPT, OpenAI) |
 | Version | v0.1.0 |
 | Date | 2026-12-20 |
 | Evidence status | EV0–EV1: conceptual proposal and analytical design |
@@ -150,11 +151,11 @@ Current evidence remains EV0–EV1. Deterministic conformance, controlled compar
 
 Ten residuals are maintained in the research register: autonomy versus interaction economy; new concepts versus new expressions; bidirectional semantic residuals; multilingual and multicultural co-creation; local evolving agreements; service discovery and competition; dynamic roles; intelligence increments and attribution; method transfer; and open society scaling.
 
-These residuals connect to future BUSI work on partner intelligence, collective power localization, negotiation and cooperation methods, organization intelligence, governance, collective learning and inheritance, and intelligence society laboratories. They are research opportunities, not predetermined stages of society development.
+These residuals connect to future BUSI work in RP-004 (Partner Intelligence Learning), RP-005 (Collective Power Localization), RP-006 (Negotiation, Contracts and Cooperation Method Learning), RP-007 (Growing Organization Intelligence), RP-008 (Intelligence Society Governance), RP-009 (Collective Learning and Inheritance) and RP-010 (Intelligence Society Laboratory). The local CLCC-GBL:H01–H08 and CLCC-GBL:OR-001–010 identifiers remain independent of the parent and IHGIP research registries. They are research opportunities, not predetermined stages of society development.
 
 ## 11. Research inheritance and boundaries
 
-CLCC-GBL belongs to BUSI as an application-oriented research Relay Piece. [RP-001 — Intelligence Handshaking and Growing Interaction Protocols](../RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md) supplies candidate interaction infrastructure. [RP-002 — Bidirectional Mountain-Echo and Growing Mutual Intelligence](../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md) supplies the relational research perspective. DSMEI remains the primary research home for cross-system Mountain-Echo algorithms and perspective translation. LMSI provides the language-mediated intelligence research interface.
+CLCC-GBL belongs to BUSI as an application-oriented research Relay Piece. [RP-001 — Intelligence Handshaking and Growing Interaction Protocols](../RP-001-Intelligence-Handshaking-and-Growing-Interaction-Protocols/README.md) supplies candidate interaction infrastructure. [RP-002 — Bidirectional Mountain-Echo and Growing Mutual Intelligence](../RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md) supplies the relational research perspective. [DSMEI](https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence) remains the primary research home for cross-system Mountain-Echo algorithms and perspective translation. Cite an independently verified version-specific DOI when available; this repository link does not assert a DOI or prove integration. LMSI provides the language-mediated intelligence research interface.
 
 The organizing principle is **One Primary Research Home, Multiple Qualified Research Links**. This Relay Piece does not redefine the parent interaction primitives or impose a new mandatory schema. It demonstrates possible applications of the shared infrastructure.
 

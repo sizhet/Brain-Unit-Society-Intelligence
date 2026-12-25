@@ -35,15 +35,17 @@ The stages below are engineering milestones rather than a mandatory interaction 
 
 ## 3. Roadmap overview
 
+The local IHGIP-GATE-0 through IHGIP-GATE-6 identifiers are engineering exit gates for M0–M6. They are not the parent BUSI G0–G6 candidate intelligence-growth coordinates. Evidence levels, disclosure profiles and experimental treatment identifiers are likewise distinct.
+
 | Stage | Minimum viable capability | Primary assets | Exit gate |
 |---|---|---|---|
-| M0 | Reproducible laboratory and baseline | EX-001, baseline registry | G0 |
-| M1 | Qualified intelligence interaction | EX-001, SPEC-001–003 | G1 |
-| M2 | Qualified cooperation contract | EX-002, SPEC-004 | G2 |
-| M3 | Executable and verified cooperation | EX-003, SPEC-005 | G3 |
-| M4 | Growing partner intelligence | EX-001, EX-004, SPEC-002 | G4 |
-| M5 | Qualified protocol method learning | EX-004, SPEC-006 | G5 |
-| M6 | Compatibility, replication and transfer | EX-004, all specifications | G6 |
+| M0 | Reproducible laboratory and baseline | EX-001, baseline registry | IHGIP-GATE-0 |
+| M1 | Qualified intelligence interaction | EX-001, SPEC-001–003 | IHGIP-GATE-1 |
+| M2 | Qualified cooperation contract | EX-002, SPEC-004 | IHGIP-GATE-2 |
+| M3 | Executable and verified cooperation | EX-003, SPEC-005 | IHGIP-GATE-3 |
+| M4 | Growing partner intelligence | EX-001, EX-004, SPEC-002 | IHGIP-GATE-4 |
+| M5 | Qualified protocol method learning | EX-004, SPEC-006 | IHGIP-GATE-5 |
+| M6 | Compatibility, replication and transfer | EX-004, all specifications | IHGIP-GATE-6 |
 
 M0–M3 establish functional foundations. M4–M5 investigate growth mechanisms. M6 investigates whether the resulting capabilities survive changes of partner, protocol version and task context. M0–M3 are primarily deterministic conformance targets; M4–M6 require controlled comparisons for claims of advantage.
 
@@ -55,7 +57,7 @@ For peak detection, the sequence `[0,3,1,4,2]` has zero-based strict interior pe
 
 For exact-window matching, use the pattern `[0,2,1,3,1]` and the development series `[0,2,1,3,1,0,0,2,1,3,1]`. Expected zero-based starts are `[0,6]`. The holdout fixture `[0,2,1,3,1,0,1,0,1,0]` has start `[0]`; the negative fixture `[0,1,0,1,0]` has no match. These are synthetic correctness fixtures, not evidence of market predictability.
 
-**G0:** independent oracle agreement on all canonical fixtures; repeatable logs; pinned implementation and configuration; measured baseline costs; no hidden access to evaluation labels by candidate generators. Record hardware, runtime, seeds and measurement units. A failure blocks comparative claims until the baseline and oracle are repaired.
+**IHGIP-GATE-0:** independent oracle agreement on all canonical fixtures; repeatable logs; pinned implementation and configuration; measured baseline costs; no hidden access to evaluation labels by candidate generators. Record hardware, runtime, seeds and measurement units. A failure blocks comparative claims until the baseline and oracle are repaired.
 
 ## 5. M1 — Minimum viable qualified interaction
 
@@ -65,7 +67,7 @@ BU-A discovers BU-B's capability and learns the indexing convention. A determini
 
 The implementation must preserve separate request authorization and capability qualification. A valid profile does not grant permission to invoke a service. A successful response does not automatically qualify a mapping for all future contexts.
 
-**G1:** all mandatory EX-001 conformance cases pass; invalid semantics, stale versions, unauthorized calls and duplicates are handled without incorrect effects; a reproducible trace reaches a qualified interaction. Test H1 against full disclosure and H2 against responder-side and shared-adapter alternatives. Measure caller, responder and total cost separately. No economic advantage is required to pass the functional gate.
+**IHGIP-GATE-1:** all mandatory EX-001 conformance cases pass; invalid semantics, stale versions, unauthorized calls and duplicates are handled without incorrect effects; a reproducible trace reaches a qualified interaction. Test H1 against full disclosure and H2 against responder-side and shared-adapter alternatives. Measure caller, responder and total cost separately. No economic advantage is required to pass the functional gate.
 
 ## 6. M2 — Minimum viable qualified cooperation contract
 
@@ -75,7 +77,7 @@ Use a resource conflict to trigger a counterproposal. A revision must invalidate
 
 Construct a finite acyclic Obligation Graph. Validate responsibility coverage, dependency consistency, resource feasibility and commitment scope. Include no-agreement, unqualified-capability and insufficient-resource cases. A correct refusal to form a contract is a successful negative test.
 
-**G2:** valid contracts can be formed and invalid contracts are rejected; no stale acceptance, unauthorized commitment or missing mandatory obligation is accepted. Evaluate H4 against a strong adaptive workflow with explicit responsibilities and validation. The stage ends at contract qualification, not execution.
+**IHGIP-GATE-2:** valid contracts can be formed and invalid contracts are rejected; no stale acceptance, unauthorized commitment or missing mandatory obligation is accepted. Evaluate H4 against a strong adaptive workflow with explicit responsibilities and validation. The stage ends at contract qualification, not execution.
 
 ## 7. M3 — Minimum viable executable cooperation
 
@@ -85,7 +87,7 @@ The contract defines O1: frozen research request by BU-A; O2: occurrence records
 
 Record both the research outcome and cooperation evidence. A missing validator must produce a residual, suspension or qualified replacement, not silent completion. For actual market research, later adapters must enforce chronological evaluation, leakage controls and appropriate statistical uncertainty; the synthetic fixtures establish none of those empirical conclusions.
 
-**G3:** every mandatory obligation has a qualified method and verification path; correct fixture outcomes and failure handling are reproducible; no unauthorized execution occurs. Compare H3 with dynamic allocation and strong joint-search alternatives, including protected uncertain candidates. Test whether sequential localization loses complementary partners. Record contract-to-method residuals even when execution succeeds.
+**IHGIP-GATE-3:** every mandatory obligation has a qualified method and verification path; correct fixture outcomes and failure handling are reproducible; no unauthorized execution occurs. Compare H3 with dynamic allocation and strong joint-search alternatives, including protected uncertain candidates. Test whether sequential localization loses complementary partners. Record contract-to-method residuals even when execution succeeds.
 
 ## 8. M4 — Minimum viable growing partner intelligence
 
@@ -93,7 +95,7 @@ Persist directional partner records, capability and mapping evidence, version re
 
 Introduce controlled perturbations: indexing convention changes, peak semantics change, profile expiry, unavailable partner and replacement specialist. Local invalidation should identify affected mappings and methods without discarding unrelated evidence. Compare this approach with full rediscovery and a strong version-aware cache with dependency invalidation.
 
-**G4:** no stale mapping is used as qualified; affected dependencies are invalidated and recovered or safely blocked; unaffected evidence is retained only under explicit conditions. H5 receives comparative support only if reuse improves the preregistered outcome or cost metric at maintained quality and reliability. Functional success alone does not prove H5.
+**IHGIP-GATE-4:** no stale mapping is used as qualified; affected dependencies are invalidated and recovered or safely blocked; unaffected evidence is retained only under explicit conditions. H5 receives comparative support only if reuse improves the preregistered outcome or cost metric at maintained quality and reliability. Functional success alone does not prove H5.
 
 ## 9. M5 — Minimum viable qualified protocol method learning
 
@@ -103,7 +105,7 @@ Keep three evolution scopes distinct: Stable Public Protocol Skeleton, Qualified
 
 Use MTE (Minimal Threshold Evolution) to investigate small candidate changes. Use MET (Method Evolution and Transfer) to preserve separation of method generation, execution and verification. NCII motivates conditional inheritance; FIU supplies a candidate organization of composable methods. These are research interfaces, not evidence that the mechanisms already work.
 
-**G5:** candidate methods cannot activate without qualification and authorization; failed candidates are rejected or suspended; rollback restores a compatible method configuration without pretending to undo external effects. H6 requires a controlled advantage over persistent memory and learned coordination baselines after including the cost of generating and qualifying methods.
+**IHGIP-GATE-5:** candidate methods cannot activate without qualification and authorization; failed candidates are rejected or suspended; rollback restores a compatible method configuration without pretending to undo external effects. H6 requires a controlled advantage over persistent memory and learned coordination baselines after including the cost of generating and qualifying methods.
 
 ## 10. M6 — Compatibility, replication and transfer
 
@@ -113,7 +115,7 @@ Evaluate H7 using interoperability success, semantic violations, regression fail
 
 Replicate selected experiments with independent implementations and a second deterministic professional domain. Transfer only those method assets whose dependencies and conditions can be requalified. Do not infer transfer from shared terminology.
 
-**G6:** compatibility and authority invariants hold in the declared test matrix; independent replication artifacts are available; transfer claims are restricted to observed domains. EV4 requires actual replication and transfer evidence, not merely completion of the test plan.
+**IHGIP-GATE-6:** compatibility and authority invariants hold in the declared test matrix; independent replication artifacts are available; transfer claims are restricted to observed domains. EV4 requires actual replication and transfer evidence, not merely completion of the test plan.
 
 ## 11. Comparative experiment design
 
@@ -178,7 +180,7 @@ Each gate report should include stage, asset revision, test manifest, expected a
 
 ```json
 {
-  "gate_id": "G4",
+  "gate_id": "IHGIP-GATE-4",
   "asset_version": "0.1.0",
   "claim_refs": ["C06"],
   "hypothesis_refs": ["H5"],

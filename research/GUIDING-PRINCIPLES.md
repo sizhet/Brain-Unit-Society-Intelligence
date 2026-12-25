@@ -183,14 +183,16 @@ These gates are engineering review labels, distinct from the G0–G6 capability 
 
 | Relay | Primary responsibility | Initial release scope |
 |---|---|---|
-| RP-001 | Intelligence Handshaking and Growing Interaction Protocols | Included |
-| RP-002 | Partner Intelligence Learning | Future |
-| RP-003 | Collective Power Localization | Future |
-| RP-004 | Negotiation, Contracts and Cooperation Method Learning | Future |
-| RP-005 | Growing Organization Intelligence | Future |
-| RP-006 | Intelligence Society Governance | Future |
-| RP-007 | Collective Learning and Inheritance | Future |
-| RP-008 | Intelligence Society Laboratory | Future |
+| RP-001 | Intelligence Handshaking and Growing Interaction Protocols (IHGIP) | Included |
+| RP-002 | Bidirectional Mountain-Echo and Growing Mutual Intelligence (BME-GMI) | Included — lightweight cross-DOI bridge |
+| RP-003 | Cross-Language Concept Co-Creation and Growing Bilingual Lexicon (CLCC-GBL) | Included — illustrative application research |
+| RP-004 | Partner Intelligence Learning | Future |
+| RP-005 | Collective Power Localization | Future |
+| RP-006 | Negotiation, Contracts and Cooperation Method Learning | Future |
+| RP-007 | Growing Organization Intelligence | Future |
+| RP-008 | Intelligence Society Governance | Future |
+| RP-009 | Collective Learning and Inheritance | Future |
+| RP-010 | Intelligence Society Laboratory | Future |
 
 The charter applies to all Relay Pieces, but their specialized methods may challenge or refine its candidate architectural principles. Shared semantic changes should be reconciled in the core before being presented as common BUSI interfaces.
 
