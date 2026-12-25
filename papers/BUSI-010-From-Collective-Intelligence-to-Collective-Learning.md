@@ -223,7 +223,7 @@ These counterexamples motivate BUSI-011 and future governance research. They als
 | DSMEI | Cross-system calling and perspective translation |
 | BUSI | Collective production and organization of intelligence increments |
 
-RP-001 (IHGIP) retains responsibility for specialized interaction protocol engineering. RP-004 develops cooperation method learning; RP-005 develops organization intelligence; RP-006 develops governance; RP-007 is the primary future home for collective learning and inheritance mechanisms; RP-008 develops shared experimental infrastructure.
+RP-001 (IHGIP) retains responsibility for specialized interaction protocol engineering. RP-006 develops cooperation method learning; RP-007 develops organization intelligence; RP-008 develops governance; RP-009 is the primary future home for collective learning and inheritance mechanisms; RP-010 develops shared experimental infrastructure. The included [RP-002 — BME-GMI](../relay/RP-002-Bidirectional-Mountain-Echo-and-Growing-Mutual-Intelligence/README.md) investigates reciprocal discovery and relational intelligence, and [RP-003 — CLCC-GBL](../relay/RP-003-Cross-Language-Concept-Co-Creation-and-Growing-Bilingual-Lexicon/README.md) provides a story-and-rules application of candidate collective intelligence production and conditional retention.
 
 Open residuals include the minimal representation of a collective increment, attribution of benefits among contributors, transfer under heterogeneous semantics, distributed qualification without excessive coordination, long-term memory economics, and recovery from contaminated inheritance. A further question is whether societies can learn better learning methods themselves without destabilizing their qualification mechanisms.
 

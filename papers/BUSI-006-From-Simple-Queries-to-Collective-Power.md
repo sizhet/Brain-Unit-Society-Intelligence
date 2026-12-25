@@ -252,7 +252,7 @@ Open research includes dynamic role discovery, multi-party complementarity beyon
 | MET/FIU | Method qualification and executable flow structures |
 | NCII/EFI | Conditional inheritance and open-ended growth |
 | RP-001 — IHGIP | Detailed interaction protocol semantics and engineering |
-| RP-003 | Specialized Collective Power Localization algorithms and experiments |
+| RP-005 | Specialized Collective Power Localization algorithms and experiments |
 
 This paper fixes the core BUSI research responsibility; it does not specify a complete production discovery system. Related-work verification and detailed comparisons with coalition formation, service discovery, task allocation and multi-agent planning belong to [BASELINES-AND-RELATED-WORK](../research/BASELINES-AND-RELATED-WORK.md). No claim of historical priority or empirical superiority is made here.
 

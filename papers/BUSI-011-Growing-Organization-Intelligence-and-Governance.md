@@ -262,7 +262,7 @@ The research must also investigate cases where a simple fixed workflow outperfor
 
 ## 16. Research Interfaces and Relay Responsibilities
 
-BUSI provides the common conceptual architecture. RP-005 — Growing Organization Intelligence is reserved for specialized role assignment, organization residual localization, recursive composition, and organizational method learning. RP-006 — Intelligence Society Governance is reserved for authority models, policy qualification, conflict handling, audit, and controlled governance evolution. RP-007 — Collective Learning and Inheritance addresses retention and transfer of qualified intelligence increments. These are proposed relay directions, not claims that the specialized repositories already exist.
+BUSI provides the common conceptual architecture. RP-007 — Growing Organization Intelligence is reserved for specialized role assignment, organization residual localization, recursive composition, and organizational method learning. RP-008 — Intelligence Society Governance is reserved for authority models, policy qualification, conflict handling, audit, and controlled governance evolution. RP-009 — Collective Learning and Inheritance addresses retention and transfer of qualified intelligence increments. These are proposed relay directions, not claims that the specialized repositories already exist.
 
 Related core documents:
 

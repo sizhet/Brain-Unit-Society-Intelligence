@@ -210,7 +210,7 @@ Negotiation must not be treated as a mechanism for bypassing permissions. A part
 
 Important failure cases include false capability claims, stale profiles, incompatible interpretations, unauthorized commitments, resource overbooking, strategic misrepresentation, collusive verification and excessive disclosure. The architecture should support selective disclosure, provenance, independent checks where needed, bounded retries and safe termination.
 
-Rollback is not a universal undo operation. Some external actions are irreversible; the contract must identify them and require appropriate authorization before execution. Compensation, notification and incident review may be necessary when reversal is impossible. Governance research belongs primarily to BUSI-011 and RP-006.
+Rollback is not a universal undo operation. Some external actions are irreversible; the contract must identify them and require appropriate authorization before execution. Compensation, notification and incident review may be necessary when reversal is impossible. Governance research belongs primarily to BUSI-011 and RP-008.
 
 ## 15. Testable hypotheses and validation
 
@@ -230,7 +230,7 @@ Compare fixed workflows, ordinary query-response collaboration and structured co
 
 Negotiation, commitment and contracts have substantial precedents in multi-agent systems, speech-act approaches, Contract Net, workflow coordination and distributed transaction research. BUSI does not claim to originate these concepts. Its research question concerns their organization as explicit, growing intelligence objects integrated with SI localization, method learning and collective inheritance. Detailed source verification and comparison belong to `../research/BASELINES-AND-RELATED-WORK.md`.
 
-RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) will deepen primitive semantics, protocol lifecycle, negotiation specifications, interoperability and protocol qualification. RP-004 — Negotiation, Contracts and Cooperation Method Learning will address multi-party optimization, contract generation, contract-to-method residuals and cooperation learning. RP-006 will deepen governance. Open questions include semantic equivalence of terms, negotiation convergence, privacy-preserving qualification, multi-party resource reservation and transfer of qualified contract fragments.
+RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) will deepen primitive semantics, protocol lifecycle, negotiation specifications, interoperability and protocol qualification. RP-006 — Negotiation, Contracts and Cooperation Method Learning will address multi-party optimization, contract generation, contract-to-method residuals and cooperation learning. RP-008 will deepen governance. Open questions include semantic equivalence of terms, negotiation convergence, privacy-preserving qualification, multi-party resource reservation and transfer of qualified contract fragments.
 
 ## 17. Conclusion
 

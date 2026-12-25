@@ -152,7 +152,7 @@ The following illustrative JSON is a research design, not a finalized schema or 
 }
 ```
 
-The empty qualification and authorization references deliberately prevent execution. A runtime must resolve and validate those references, not merely check whether fields exist. The interface should also bind input and output schemas, evidence predicates and actual participant identities before activation. [SPEC-004](../specs/SPEC-004-Growing-Protocol-and-Cooperation-Method-Interface.md) is the intended core specification home; RP-001 and RP-004 can develop machine-readable schemas and conformance tests.
+The empty qualification and authorization references deliberately prevent execution. A runtime must resolve and validate those references, not merely check whether fields exist. The interface should also bind input and output schemas, evidence predicates and actual participant identities before activation. [SPEC-004](../specs/SPEC-004-Growing-Protocol-and-Cooperation-Method-Interface.md) is the intended core specification home; RP-001 and RP-006 can develop machine-readable schemas and conformance tests.
 
 ## 8. MET and cooperation method generation
 
@@ -258,7 +258,7 @@ Important unresolved questions include the completeness of obligation decomposit
 
 BUSI owns the society-level architecture and the relationship between cooperation and collective learning. MET owns the general separation of method generation, execution and verification. FIU owns method-bearing flow structures and lineage. DSMEI owns cross-system interaction and perspective translation. NCII owns conditional inheritance mechanisms. MCPMA-2027 supplies a domain-specific research scenario.
 
-RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) retains responsibility for protocol semantics, state transitions and contract-to-execution interface details. RP-004 — Negotiation, Contracts and Cooperation Method Learning is the proposed home for specialized multi-party contract synthesis, residual-guided method generation, method libraries and cooperation experiments. RP-007 and RP-008 can extend collective inheritance and laboratory validation respectively.
+RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) retains responsibility for protocol semantics, state transitions and contract-to-execution interface details. RP-006 — Negotiation, Contracts and Cooperation Method Learning is the proposed home for specialized multi-party contract synthesis, residual-guided method generation, method libraries and cooperation experiments. RP-009 and RP-010 can extend collective inheritance and laboratory validation respectively.
 
 These links follow the principle of one primary research home with multiple qualified research links. They are research directions, not assertions of completed integrations.
 

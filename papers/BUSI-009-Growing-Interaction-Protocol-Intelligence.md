@@ -238,7 +238,7 @@ Interaction records should be minimized and retained according to policy. Learni
 
 BUSI-009 establishes the parent-level research responsibility of growing interaction methods. It does not define a complete interoperability standard or claim novelty over all prior adaptive protocol, multi-agent communication, or organizational learning research.
 
-The specialized RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) — is the primary research home for primitive semantics, protocol state transitions, progressive disclosure algorithms, compatibility adapters, protocol-learning qualification, and detailed experiments. RP-002 owns deeper partner-intelligence learning; RP-004 owns cooperation-method generation; RP-006 owns specialized governance; RP-007 owns collective learning and inheritance.
+The specialized RP-001 — Intelligence Handshaking and Growing Interaction Protocols (IHGIP) — is the primary research home for primitive semantics, protocol state transitions, progressive disclosure algorithms, compatibility adapters, protocol-learning qualification, and detailed experiments. RP-004 owns deeper partner-intelligence learning; RP-006 owns cooperation-method generation; RP-008 owns specialized governance; RP-009 owns collective learning and inheritance.
 
 Open questions include primitive completeness, safe automatic extension discovery, cross-partner transfer, multi-party compatibility, protocol drift, distributed version governance, and the conditions under which new interaction languages might emerge. The last question is a research hypothesis connected to DSMEI, not a demonstrated account of human language evolution.
 

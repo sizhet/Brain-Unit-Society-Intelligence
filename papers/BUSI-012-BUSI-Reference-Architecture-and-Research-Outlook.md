@@ -246,14 +246,16 @@ The BUSI core is the primary research home for the integrated societal architect
 
 | Relay | Research responsibility | Initial release scope |
 |---|---|---|
-| RP-001 IHGIP | Intelligence handshaking and growing interaction protocols | Included specialized relay |
-| RP-002 | Partner intelligence learning | Future relay |
-| RP-003 | Collective power localization | Future relay |
-| RP-004 | Negotiation, contracts and cooperation method learning | Future relay |
-| RP-005 | Growing organization intelligence | Future relay |
-| RP-006 | Intelligence society governance | Future relay |
-| RP-007 | Collective learning and inheritance | Future relay |
-| RP-008 | Intelligence society laboratory | Future relay |
+| RP-001 IHGIP | Intelligence handshaking and growing interaction protocols | Included specialized relay (36 assets) |
+| RP-002 BME-GMI | Bidirectional Mountain-Echo and Growing Mutual Intelligence | Included cross-DOI bridge (1 asset) |
+| RP-003 CLCC-GBL | Cross-Language Concept Co-Creation and Growing Bilingual Lexicon | Included application research relay (16 assets) |
+| RP-004 | Partner intelligence learning | Future relay |
+| RP-005 | Collective power localization | Future relay |
+| RP-006 | Negotiation, contracts and cooperation method learning | Future relay |
+| RP-007 | Growing organization intelligence | Future relay |
+| RP-008 | Intelligence society governance | Future relay |
+| RP-009 | Collective learning and inheritance | Future relay |
+| RP-010 | Intelligence society laboratory | Future relay |
 
 The research organization distinguishes L1 Research Seed DOI, L2 Research Relay Piece, and L3 Independent Research DOI. These are publication organization levels, not the interaction layers L0–L7. A relay may mature into an independent research home after sufficient differentiation and qualification. One primary research home and multiple qualified research links should reduce duplicated responsibility.
 
