@@ -448,4 +448,7 @@
 121. Growing Reference Intelligence (GRI) - \
     From Multi-Granularity Reference Construction and Residual Localization to Adaptive Trajectory Response and MTE-Driven Intelligence Evolution. \
     Repository: https://github.com/sizhet/Growing-Reference-Intelligence
-               
+ 
+122. Embodied Rational Reference Intelligence (ERRI) - \
+    Self-Generation, Growth, Intervention, and the Mission of Artificial Intelligence in Individual and Collective Intelligence Evolution. \
+    Repository: https://github.com/sizhet/Embodied-Rational-Reference-Intelligence               
