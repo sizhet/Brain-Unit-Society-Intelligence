@@ -175,7 +175,7 @@ The two research projects should reinforce one another without being collapsed i
 
 The agreed research organization follows the principle of one primary research home and multiple qualified research links. The BUSI core retains common semantics, architecture, hypotheses, and representative examples. Specialized research is distributed through Relay Pieces.
 
-RP-001, Intelligence Handshaking and Growing Interaction Protocols (IHGIP), is included in the initial release. RP-002 through RP-008 remain future research directions covering partner intelligence, collective power localization, contracts and cooperation methods, organization, governance, collective learning, and the intelligence society laboratory.
+**Editorial release update (v0.1.0, after the reconstructed discussion).** The original discussion motivated RP-001, Intelligence Handshaking and Growing Interaction Protocols (IHGIP). The subsequently assembled release also includes RP-002, Bidirectional Mountain-Echo and Growing Mutual Intelligence (BME-GMI), as a lightweight cross-DOI link to DSMEI, and RP-003, Cross-Language Concept Co-Creation and Growing Bilingual Lexicon (CLCC-GBL), as an illustrative autonomous-society application. RP-004 through RP-010 remain future research directions covering partner intelligence, collective power localization, contracts and cooperation methods, organization, governance, collective learning, and the intelligence society laboratory. This later editorial update does not alter the original research dates.
 
 This arrangement is itself an illustrative analogy for distributed research and collective learning. It is not empirical proof of the proposed intelligence society architecture.
 

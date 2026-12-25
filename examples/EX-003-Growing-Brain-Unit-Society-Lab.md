@@ -284,7 +284,7 @@ Each stage requires reproducible evidence before proceeding. Publish configurati
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Relay research map](../relay/README.md)
 
-RP-008 — Intelligence Society Laboratory is the proposed primary research home for expanded experimental infrastructure. RP-001 contributes protocol experiments; RP-002 partner learning; RP-003 collective power localization; RP-004 cooperation methods; RP-005 organization adaptation; RP-006 governance; RP-007 collective learning and inheritance. The future relay pieces are not assumed to exist as completed artifacts in v0.1.0.
+RP-010 — Intelligence Society Laboratory is the proposed primary research home for expanded experimental infrastructure. RP-001 contributes protocol experiments; RP-004 partner learning; RP-005 collective power localization; RP-006 cooperation methods; RP-007 organization adaptation; RP-008 governance; RP-009 collective learning and inheritance. RP-002 (BME-GMI) and RP-003 (CLCC-GBL) are included complementary research designs for reciprocal learning and autonomous four-BU cooperation. Future RP-004–010 are not assumed to exist as completed artifacts in v0.1.0.
 
 The broader research opportunity is to test the same experimental pattern in robotics, engineering design, scientific research and other distributed professional systems. Domain-specific validation must remain independent of BUSI's organizational claims.
 

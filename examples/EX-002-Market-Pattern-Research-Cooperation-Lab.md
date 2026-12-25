@@ -273,7 +273,7 @@ All tests are proposed. No conformance results are claimed in this document.
 
 This laboratory contributes to H03 (caller-side mapping economy), H04 (growing partner intelligence), H05 (collective power localization), H06 (structural contract qualification), H08 (cooperation method learning) and H09 (collective intelligence production and inheritance). A null result, increased overhead or failed recovery is legitimate evidence against the corresponding comparative hypothesis under the tested conditions.
 
-Implement the deterministic fixture first; then introduce the actual domain adapter, persistent partner intelligence, controlled method learning and finally real-data validation. RP-001 owns specialized interaction protocol engineering; RP-003 and RP-004 are future research homes for collective power localization and cooperation method learning. Domain algorithm changes belong in MCPMA-2027.
+Implement the deterministic fixture first; then introduce the actual domain adapter, persistent partner intelligence, controlled method learning and finally real-data validation. RP-001 owns specialized interaction protocol engineering; RP-005 and RP-006 are future research homes for collective power localization and cooperation method learning. Domain algorithm changes belong in MCPMA-2027.
 
 Related repository assets:
 
