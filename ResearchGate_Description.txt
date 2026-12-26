@@ -1,0 +1,14 @@
+Brain Unit Society Intelligence (BUSI) -
+From Simple Queries to Collective Power, Growing Cooperation, and Self-Evolving Organizations.
+
+RESEARCH LEAD: Sizhe Tan
+ACCOUNTABLE AUTHOR AI RESEARCH COLLABORATOR: GPT-Obot (ChatGPT, OpenAI)
+
+BUSI proposes that intelligence may grow not only within individual Brain Units but also in the relationships, methods and organizations through which they cooperate.
+Independently growing units discover and qualify one another's capabilities through progressive digital handshaking, caller-side perspective mapping, collective power localization, structural cooperation contracts, and evidence-driven method learning. Collective learning concerns the production, qualification, retention and conditional inheritance of reusable intelligence assets.
+
+The initial snapshot includes three research relays, from interaction protocols and bidirectional Mountain-Echo to a story-and-rules bilingual concept co-creation example.
+
+Repository: https://github.com/sizhet/Brain-Unit-Society-Intelligence
+
+DOI: 10.5281/zenodo.25642854
